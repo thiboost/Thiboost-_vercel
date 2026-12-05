@@ -1,0 +1,3 @@
+{
+  "headers": [{ "source": "/thiboost.apk", "headers": [{ "key": "Content-Type", "value": "application/vnd.android.package-archive" }, { "key": "Content-Disposition", "value": "attachment; filename=Thiboost.apk" }] }]
+}

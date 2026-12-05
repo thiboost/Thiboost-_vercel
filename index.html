@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thiboost - Produits Digitaux | Nkolbisson Yaoundé Cameroun</title>
+<meta name="description" content="Thiboost à Nkolbisson Yaoundé Cameroun. Recharge dès 200 FCFA, Produits Digitaux, Boost, Formations. WhatsApp 690376452.">
+<meta name="keywords" content="thiboost, thiboost cameroun, thiboost yaoundé, thiboost nkolbisson">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://thiboost.online/">
+<meta property="og:title" content="Thiboost - Produits Digitaux | Yaoundé Cameroun">
+<meta property="og:description" content="Recharge dès 200 FCFA • Produits Digitaux • Boost • Formations • Nkolbisson Yaoundé. WhatsApp 690376452">
+<meta property="og:url" content="https://thiboost.online/">
+<meta property="og:image" content="https://thiboost.online/logo.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Thiboost","telephone":"+237690376452","address":{"@type":"PostalAddress","streetAddress":"Nkolbisson","addressLocality":"Yaoundé","addressCountry":"CM"}}
+</script>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#4F46E5">
+<link rel="apple-touch-icon" href="logo.png">
+<link rel="icon" href="logo.png">
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+  :root, [data-theme="light"] { --bg: #F8FAFC; --card: #FFFFFF; --card2: #F8FAFC; --text: #0F172A; --text2: #64748B; --text3: #334155; --border: #E2E8F0; --header-bg: rgba(255,255,255,0.96); --hero-overlay: rgba(15,23,42,0.82); --shadow: 0 2px 10px rgba(0,0,0,0.03); }
+  [data-theme="dark"] { --bg: #0F172A; --card: #1E293B; --card2: #0F172A; --text: #F1F5F9; --text2: #94A3B8; --text3: #CBD5E1; --border: #334155; --header-bg: rgba(15,23,42,0.96); --hero-overlay: rgba(0,0,0,0.65); --shadow: 0 2px 10px rgba(0,0,0,0.3); }
+  body { background: var(--bg); min-height: 100vh; color: var(--text); transition: background 0.3s, color 0.3s; }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(25px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes floatLogo { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+  @keyframes pulseGlow { 0% { box-shadow: 0 0 0 0 rgba(79,70,229,0.45); } 70% { box-shadow: 0 0 0 14px rgba(79,70,229,0); } 100% { box-shadow: 0 0 0 0 rgba(79,70,229,0); } }
+  @keyframes shine { 0% { left: -100%; } 100% { left: 160%; } }
+  @keyframes defile { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  @keyframes clignote { 0%,100% { opacity: 1; } 50% { opacity: 0.3; } }
+  @keyframes slideNotif { 0% { transform: translateY(120%); opacity: 0; } 10% { transform: translateY(0); opacity: 1; } 90% { transform: translateY(0); opacity: 1; } 100% { transform: translateY(120%); opacity: 0; } }
+  @keyframes heartBeat { 0%,100% { transform: scale(1); } 25% { transform: scale(1.15); } 40% { transform: scale(1); } }
+  .topbar { position: sticky; top: 0; z-index: 100; background: var(--header-bg); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; gap: 8px; }
+  .topbar-left { display: flex; align-items: center; gap: 10px; }
+  .topbar-logo { width: 42px; height: 42px; border-radius: 11px; object-fit: cover; }
+  .topbar-left b { font-size: 18px; color: var(--text); line-height: 1; display: block; }
+  .topbar-left span { font-size: 11px; color: var(--text2); }
+  .topbar-nav { display: none; gap: 18px; font-size: 14px; font-weight: 600; }
+  .topbar-nav a { color: var(--text3); text-decoration: none; }
+  .topbar-nav a:hover { color: #4F46E5; }
+  .topbar-right { display: flex; align-items: center; gap: 8px; }
+  .theme-btn { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--border); background: var(--card); cursor: pointer; font-size: 19px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  /* BOUTON LANGUE FR / EN */
+  .lang-btn { height: 40px; padding: 0 12px; border-radius: 20px; border: 1px solid var(--border); background: var(--card); color: var(--text); cursor: pointer; font-size: 13px; font-weight: bold; display: flex; align-items: center; gap: 4px; flex-shrink: 0; }
+  .lang-btn .active { background: #4F46E5; color: white; padding: 3px 7px; border-radius: 10px; }
+  .topbar-cta { background: #25D366; color: white; text-decoration: none; font-size: 13px; font-weight: bold; padding: 9px 14px; border-radius: 20px; white-space: nowrap; }
+  .hero { background-image: url('fond.jpg'); background-size: cover; background-position: center; position: relative; padding: 22px 16px 26px; overflow: hidden; }
+  .hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, var(--hero-overlay), rgba(15,23,42,0.92)); }
+  .hero-inner { position: relative; max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; }
+  .hero-text { color: white; text-align: center; animation: fadeUp 0.7s ease; }
+  .hero-text .pill { display: inline-block; background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.25); font-size: 12px; font-weight: bold; padding: 6px 12px; border-radius: 20px; margin-bottom: 12px; }
+  .hero-text h1 { font-size: 30px; line-height: 1.15; margin-bottom: 10px; }
+  .hero-text h1 span { color: #FBBF24; }
+  .hero-text p { font-size: 14.5px; line-height: 1.6; opacity: 0.9; max-width: 520px; margin: 0 auto; }
+  .stars { color: #F59E0B; font-size: 16px; margin: 12px 0 6px; }
+  .stars span { color: white; font-size: 12px; font-weight: bold; margin-left: 4px; }
+  .trust-row { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+  .trust-badge { background: white; color: #15803D; font-size: 11.5px; font-weight: bold; padding: 6px 10px; border-radius: 20px; }
+  .trust-badge.gold { color: #92400E; }
+  .trust-badge.blue { color: #1D4ED8; }
+  .app-card { background: var(--card); border-radius: 22px; padding: 22px 18px; text-align: center; box-shadow: 0 20px 50px rgba(0,0,0,0.35); animation: fadeUp 0.7s ease 0.15s both; border: 1px solid var(--border); }
+  .logo-img { width: 80px; height: 80px; border-radius: 18px; object-fit: cover; margin: 0 auto 10px; display: block; animation: floatLogo 3s ease-in-out infinite; box-shadow: 0 10px 25px rgba(79,70,229,0.35); }
+  .logo-fallback { width: 80px; height: 80px; background: linear-gradient(135deg, #4F46E5, #2563EB); color: white; font-size: 30px; font-weight: bold; border-radius: 18px; display: flex; align-items: center; justify-content: center; margin: 0 auto 10px; animation: floatLogo 3s ease-in-out infinite; }
+  .badge { display: inline-block; background: #EEF2FF; color: #4F46E5; font-size: 11.5px; font-weight: bold; padding: 6px 12px; border-radius: 20px; margin-bottom: 10px; }
+  .status { padding: 10px; border-radius: 12px; font-size: 13px; font-weight: bold; margin-bottom: 14px; }
+  .offline { background: #FEE2E2; color: #DC2626; }
+  .online { background: #DCFCE7; color: #16A34A; }
+  .counters { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin-bottom: 16px; }
+  .counter-box { background: var(--card2); border: 1px solid var(--border); border-radius: 12px; padding: 9px 4px; }
+  .counter-box b { font-size: 17px; color: #4F46E5; display: block; }
+  .counter-box span { font-size: 11px; color: var(--text2); display: block; margin-top: 2px; line-height: 1.2; }
+  .btn-main { width: 100%; padding: 16px; border: none; border-radius: 14px; font-size: 16px; font-weight: bold; cursor: pointer; color: white; display: none; text-decoration: none; position: relative; overflow: hidden; }
+  .btn-main::after { content: ""; position: absolute; top: 0; left: -100%; width: 50%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent); animation: shine 2.5s infinite; }
+  .btn-iphone { background: #111827; }
+  .btn-android { background: linear-gradient(135deg, #4F46E5, #2563EB); animation: pulseGlow 2s infinite; }
+  .btn-wait { background: #CBD5E1; display: block; cursor: not-allowed; }
+  .instruction { display: none; background: var(--card2); border: 1px solid var(--border); border-radius: 12px; padding: 12px; margin-top: 12px; text-align: left; font-size: 13px; line-height: 1.6; color: var(--text3); }
+  .apk-info { display: none; background: #EFF6FF; border: 1px solid #BFDBFE; border-radius: 12px; padding: 10px; margin-top: 10px; font-size: 12.5px; color: #1E40AF; line-height: 1.5; }
+  [data-theme="dark"] .apk-info { background: #1E3A8A; border-color: #3B82F6; color: #DBEAFE; }
+  .main { max-width: 1100px; margin: 0 auto; padding: 20px 16px 40px; background: var(--bg); }
+  .section { background: var(--card); border-radius: 18px; padding: 18px; margin-bottom: 18px; border: 1px solid var(--border); box-shadow: var(--shadow); }
+  .section h2 { font-size: 18px; margin-bottom: 14px; color: var(--text); }
+  .recharge { background: linear-gradient(135deg, #FFFBEB, #FEF3C7); border: 1px dashed #F59E0B; border-radius: 14px; padding: 14px; position: relative; overflow: hidden; text-align: center; }
+  [data-theme="dark"] .recharge { background: linear-gradient(135deg, #451A03, #78350F); }
+  .recharge::before { content: "🔥 POPULAIRE"; position: absolute; top: 0; right: 0; background: #EF4444; color: white; font-size: 10px; font-weight: bold; padding: 4px 8px; border-bottom-left-radius: 10px; }
+  .recharge b { color: #D97706; font-size: 15px; }
+  .recharge span { display: block; color: #64748B; font-size: 13px; margin-top: 4px; }
+  .recharge .prix { font-size: 22px; font-weight: bold; color: #111827; margin-top: 6px; }
+  [data-theme="dark"] .recharge .prix { color: white; }
+  .carousel-wrap { overflow: hidden; border-radius: 16px; }
+  .carousel-track { display: flex; gap: 10px; width: max-content; animation: defile 18s linear infinite; }
+  .carousel-wrap:hover .carousel-track { animation-play-state: paused; }
+  .carousel-track img { width: 230px; height: 150px; object-fit: cover; border-radius: 14px; flex-shrink: 0; }
+  .carousel-track .slide-text { width: 230px; height: 150px; border-radius: 14px; flex-shrink: 0; background: linear-gradient(135deg, #4F46E5, #2563EB); color: white; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 10px; }
+  .carousel-track .slide-text b { font-size: 15px; }
+  .carousel-track .slide-text span { font-size: 12px; margin-top: 4px; opacity: 0.9; }
+  .carousel-hint { font-size: 12px; color: var(--text2); margin-top: 8px; text-align: center; }
+  .services-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .service { background: var(--card2); border: 1px solid var(--border); border-radius: 14px; padding: 16px 10px; text-align: center; transition: transform 0.3s, box-shadow 0.3s; }
+  .service:hover { transform: translateY(-4px); box-shadow: 0 10px 25px rgba(0,0,0,0.12); }
+  .service .s-icon { font-size: 28px; display: block; margin-bottom: 8px; }
+  .service b { font-size: 14px; display: block; line-height: 1.3; color: var(--text); }
+  .service span { font-size: 12px; color: var(--text2); display: block; margin-top: 4px; line-height: 1.4; }
+  .secure { background: #F0FDF4; border: 1px solid #BBF7D0; border-radius: 14px; padding: 12px; display: flex; gap: 10px; align-items: center; margin-top: 14px; }
+  [data-theme="dark"] .secure { background: #14532D; border-color: #22C55E; }
+  .secure .s-ico { font-size: 26px; animation: heartBeat 2s infinite; }
+  .secure b { font-size: 13px; color: #166534; display: block; }
+  [data-theme="dark"] .secure b { color: #BBF7D0; }
+  .secure span { font-size: 12px; color: #475569; line-height: 1.4; display: block; }
+  [data-theme="dark"] .secure span { color: #DCFCE7; }
+  .avis-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  .avis-card { background: var(--card2); border: 1px solid var(--border); border-radius: 14px; padding: 12px; display: flex; gap: 10px; }
+  .avis-avatar { width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(135deg, #4F46E5, #EC4899); color: white; display: flex; align-items: center; justify-content: center; font-weight: bold; flex-shrink: 0; }
+  .avis-card b { font-size: 13px; display: block; color: var(--text); }
+  .avis-card .a-stars { color: #F59E0B; font-size: 12px; }
+  .avis-card p { font-size: 12.5px; color: var(--text3); line-height: 1.5; margin-top: 3px; }
+  .avis-verified { font-size: 11px; color: #16A34A; font-weight: bold; }
+  .grid-2 { display: grid; grid-template-columns: 1fr; gap: 18px; }
+  .info-line { display: flex; gap: 10px; margin-bottom: 12px; font-size: 13.5px; line-height: 1.5; color: var(--text3); }
+  .info-line b { color: var(--text); display: block; }
+  .info-icon { font-size: 18px; flex-shrink: 0; }
+  .btn-map { display: block; text-align: center; margin-top: 12px; background: #0F172A; color: white; text-decoration: none; padding: 12px; border-radius: 12px; font-size: 14px; font-weight: bold; }
+  [data-theme="dark"] .btn-map { background: white; color: #0F172A; }
+  .btn-whatsapp { display: block; text-align: center; margin-top: 10px; background: #25D366; color: white; text-decoration: none; padding: 12px; border-radius: 12px; font-size: 14px; font-weight: bold; }
+  .map-img { width: 100%; height: 160px; object-fit: cover; border-radius: 12px; margin-bottom: 12px; display: block; }
+  .hours { font-size: 13px; color: var(--text3); line-height: 1.7; }
+  .hours b { color: #16A34A; }
+  .dot-live { display: inline-block; width: 9px; height: 9px; background: #22C55E; border-radius: 50%; margin-right: 5px; animation: clignote 1.2s infinite; }
+  .footer { background: #0F172A; color: #94A3B8; text-align: center; padding: 22px 16px; font-size: 12.5px; line-height: 1.6; }
+  .footer b { color: white; font-size: 14px; }
+  .notif { position: fixed; bottom: 16px; left: 12px; right: 12px; max-width: 380px; margin: 0 auto; background: var(--card); border: 1px solid var(--border); border-radius: 14px; box-shadow: 0 10px 30px rgba(0,0,0,0.3); padding: 12px; display: none; gap: 10px; align-items: center; z-index: 999; text-align: left; }
+  .notif-ico { width: 42px; height: 42px; border-radius: 50%; background: #DCFCE7; display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+  .notif b { font-size: 13px; color: var(--text); display: block; }
+  .notif span { font-size: 12px; color: var(--text2); display: block; }
+  .theme-float { position: fixed; bottom: 20px; right: 16px; z-index: 998; width: 52px; height: 52px; border-radius: 50%; border: none; background: var(--text); color: var(--bg); font-size: 22px; cursor: pointer; box-shadow: 0 8px 20px rgba(0,0,0,0.3); display: flex; align-items: center; justify-content: center; }
+  @media (min-width: 768px) {
+    .topbar { padding: 12px 32px; }
+    .topbar-nav { display: flex; }
+    .hero { padding: 40px 32px 50px; }
+    .hero-inner { flex-direction: row; align-items: center; gap: 40px; }
+    .hero-text { text-align: left; flex: 1; }
+    .hero-text h1 { font-size: 46px; }
+    .hero-text p { font-size: 17px; margin: 0; }
+    .hero-text .stars, .trust-row { justify-content: flex-start; }
+    .app-card { width: 380px; flex-shrink: 0; }
+    .main { padding: 28px 32px 50px; }
+    .services-grid { grid-template-columns: repeat(3, 1fr); }
+    .avis-grid { grid-template-columns: repeat(3, 1fr); }
+    .grid-2 { grid-template-columns: 1.2fr 1fr; }
+    .carousel-track img, .carousel-track .slide-text { width: 300px; height: 180px; }
+    .section { padding: 22px; }
+    .theme-float { display: none; }
+  }
+  @media (min-width: 1024px) { .hero-text h1 { font-size: 52px; } }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-left">
+    <img src="logo.png" class="topbar-logo" alt="Thiboost" onerror="this.style.display='none'">
+    <div><b>THIBOOST</b><span data-i18n="topSub">Nkolbisson • Yaoundé ✔ Vérifié</span></div>
+  </div>
+  <nav class="topbar-nav">
+    <a href="#services" data-i18n="navServices">Services</a>
+    <a href="#avis" data-i18n="navAvis">Avis</a>
+    <a href="#localisation" data-i18n="navLoc">Localisation</a>
+    <a href="#horaires" data-i18n="navHours">Horaires</a>
+  </nav>
+  <div class="topbar-right">
+    <button id="langBtn" class="lang-btn"><span id="langFR" class="active">FR</span> | <span id="langEN">EN</span></button>
+    <button id="themeBtn" class="theme-btn" title="Mode sombre / clair">🌙</button>
+    <a class="topbar-cta" href="https://wa.me/237690376452" target="_blank">💬 690 37 64 52</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <span class="pill" data-i18n="heroPill">🔥 N°1 DES PRODUITS DIGITAUX À YAOUNDÉ</span>
+      <h1><span data-i18n="heroTitle1">Bienvenue sur</span> <span>Thiboost</span><br><span data-i18n="heroTitle2">Recharge. Booste. Réussis.</span></h1>
+      <p data-i18n="heroDesc">Ta plateforme de produits digitaux à Nkolbisson, Yaoundé. Recharge dès 200 FCFA, Boost TikTok, Formations, Création de sites. Rapide, sécurisé, 7j/7.</p>
+      <div class="stars">★★★★★ <span data-i18n="stars">4.9/5 • 2 347 avis vérifiés</span></div>
+      <div class="trust-row">
+        <span class="trust-badge" data-i18n="badgeVerified">✅ Vérifié</span>
+        <span class="trust-badge gold" data-i18n="badgeTop">🏆 N°1 à Yaoundé</span>
+        <span class="trust-badge blue" data-i18n="badgeSecure">🔒 Paiement Sécurisé</span>
+      </div>
+    </div>
+    <div class="app-card">
+      <img src="logo.png" alt="Thiboost NP" class="logo-img" onerror="this.style.display='none'; document.getElementById('logoFallback').style.display='flex';">
+      <div id="logoFallback" class="logo-fallback" style="display:none;">NP</div>
+      <div class="badge" id="badgeDevice">THIBOOST • NKOLBISSON YAOUNDÉ</div>
+      <div id="status" class="status offline">● <span data-i18n="offline">Pas de connexion internet</span></div>
+      <div class="counters">
+        <div class="counter-box"><b><span id="c1">0</span>+</b><span data-i18n="count1">Clients satisfaits</span></div>
+        <div class="counter-box"><b><span id="c2">0</span>+</b><span data-i18n="count2">Commandes livrées</span></div>
+        <div class="counter-box"><b><span id="c3">0</span> min</b><span data-i18n="count3">Livraison rapide</span></div>
+      </div>
+      <button id="btnIphone" class="btn-main btn-iphone" data-i18n="btnIphone"> Ouvrir Thiboost →</button>
+      <a id="btnAndroid" class="btn-main btn-android" href="thiboost.apk" download="Thiboost.apk" data-i18n="btnAndroid">📥 Télécharger l'App Thiboost (APK)</a>
+      <button id="btnWait" class="btn-main btn-wait" data-i18n="btnWait">En attente de connexion...</button>
+      <div id="instIphone" class="instruction"><b>🍎 <span data-i18n="instIphoneTitle">Sur iPhone :</span></b><br><span data-i18n="instIphoneText">1️⃣ Clique sur « Ouvrir Thiboost »<br>2️⃣ Partager ⬆️ > Sur l'écran d'accueil > Ajouter</span></div>
+      <div id="instAndroid" class="instruction"><b>🤖 <span data-i18n="instAndroidTitle">Sur Android :</span></b><br><span data-i18n="instAndroidText">1️⃣ Clique sur « Télécharger l'App (APK) »<br>2️⃣ Ouvre Thiboost.apk<br>3️⃣ Installer > Autorise « Sources inconnues »</span></div>
+      <div id="apkInfo" class="apk-info">📦 <b>Thiboost.apk</b> • Version 1.0 • Android 7.0+ • <span data-i18n="free">Gratuit</span> • <span style="color:#16A34A;" data-i18n="noVirus">✔ Vérifié sans virus</span></div>
+    </div>
+  </div>
+</section>
+
+<main class="main">
+  <div class="section">
+    <div class="recharge"><b data-i18n="rechargeTitle">🎁 Pour les membres</b><span data-i18n="rechargeSub">Recharge ton compte facilement</span><div class="prix" data-i18n="rechargePrice">À partir de 200 FCFA</div><span>MTN MoMo • Orange Money</span></div>
+    <div class="secure"><span class="s-ico">🛡️</span><div><b data-i18n="secureTitle">🔒 100% Sécurisé & Fiable</b><span data-i18n="secureText">MTN MoMo & Orange Money vérifiés. Ton argent est en sécurité. Remboursement garanti si problème.</span></div></div>
+  </div>
+  <div class="section">
+    <h2 data-i18n="galleryTitle">📸 Nos Réalisations & Offres</h2>
+    <div class="carousel-wrap"><div class="carousel-track">
+      <img src="slide1.jpg" alt="Thiboost 1" onerror="this.style.display='none';">
+      <div class="slide-text"><b data-i18n="slide1Title">💳 Recharge 200 FCFA</b><span>MTN MoMo • Orange Money<br>Nkolbisson Yaoundé</span></div>
+      <img src="slide2.jpg" alt="Thiboost 2" onerror="this.style.display='none';">
+      <div class="slide-text" style="background: linear-gradient(135deg, #F59E0B, #EF4444);"><b data-i18n="slide2Title">🚀 Boost TikTok & FB</b><span data-i18n="slide2Sub">Abonnés • Likes • Vues</span></div>
+      <img src="slide3.jpg" alt="Thiboost 3" onerror="this.style.display='none';">
+      <div class="slide-text" style="background: linear-gradient(135deg, #16A34A, #059669);"><b data-i18n="slide3Title">🎓 Formations</b><span data-i18n="slide3Sub">Business en ligne<br>Yaoundé - Cameroun</span></div>
+      <img src="slide4.jpg" alt="Thiboost 4" onerror="this.style.display='none';">
+      <img src="slide1.jpg" alt="" onerror="this.style.display='none';">
+      <div class="slide-text"><b data-i18n="slide1Title2">💳 Recharge 200 FCFA</b><span>MTN MoMo • Orange Money<br>Nkolbisson Yaoundé</span></div>
+      <img src="slide2.jpg" alt="" onerror="this.style.display='none';">
+      <div class="slide-text" style="background: linear-gradient(135deg, #F59E0B, #EF4444);"><b data-i18n="slide2Title2">🚀 Boost TikTok & FB</b><span data-i18n="slide2Sub2">Abonnés • Likes • Vues</span></div>
+      <img src="slide3.jpg" alt="" onerror="this.style.display='none';">
+      <div class="slide-text" style="background: linear-gradient(135deg, #16A34A, #059669);"><b data-i18n="slide3Title2">🎓 Formations</b><span data-i18n="slide3Sub2">Business en ligne<br>Yaoundé - Cameroun</span></div>
+      <img src="slide4.jpg" alt="" onerror="this.style.display='none';">
+    </div></div>
+    <div class="carousel-hint" data-i18n="carouselHint">👈 Fais défiler • Touche pour mettre en pause</div>
+  </div>
+  <div class="section" id="services">
+    <h2 data-i18n="servicesTitle">✨ Nos Services Disponibles</h2>
+    <div class="services-grid">
+      <div class="service"><span class="s-icon">💳</span><b data-i18n="s1Title">Recharge de Compte</b><span data-i18n="s1Sub">À partir de 200 FCFA<br>MTN • Orange</span></div>
+      <div class="service"><span class="s-icon">🛒</span><b data-i18n="s2Title">Produits Digitaux</b><span data-i18n="s2Sub">Comptes, abonnements<br>& outils en ligne</span></div>
+      <div class="service"><span class="s-icon">🚀</span><b data-i18n="s3Title">Boost Réseaux Sociaux</b><span data-i18n="s3Sub">Abonnés, likes<br>vues & partages</span></div>
+      <div class="service"><span class="s-icon">🎓</span><b data-i18n="s4Title">Formations</b><span data-i18n="s4Sub">Business en ligne<br>& marketing digital</span></div>
+      <div class="service"><span class="s-icon">💻</span><b data-i18n="s5Title">Création de Sites</b><span data-i18n="s5Sub">Site vitrine, boutique<br>& app mobile</span></div>
+      <div class="service"><span class="s-icon">🎨</span><b data-i18n="s6Title">Design & Logo</b><span data-i18n="s6Sub">Logo, flyer, affiche<br>professionnelle</span></div>
+    </div>
+  </div>
+  <div class="section" id="avis">
+    <h2 data-i18n="avisTitle">💬 Ce que disent nos clients</h2>
+    <div class="avis-grid">
+      <div class="avis-card"><div class="avis-avatar">K</div><div><b>Kevin M. • Nkolbisson</b> <span class="a-stars">★★★★★</span> <span class="avis-verified" data-i18n="verified">✔ Achat vérifié</span><p data-i18n="avis1">« J'ai rechargé 1000 FCFA en 2 minutes, c'était rapide. Thiboost c'est du sérieux ! »</p></div></div>
+      <div class="avis-card"><div class="avis-avatar" style="background: linear-gradient(135deg, #F59E0B, #EF4444);">A</div><div><b>Aïcha B. • Yaoundé</b> <span class="a-stars">★★★★★</span> <span class="avis-verified" data-i18n="verified2">✔ Achat vérifié</span><p data-i18n="avis2">« Mon boost TikTok est arrivé en 10 min. Service client très gentil sur WhatsApp. »</p></div></div>
+      <div class="avis-card"><div class="avis-avatar" style="background: linear-gradient(135deg, #16A34A, #059669);">B</div><div><b>Bryan T. • Odza</b> <span class="a-stars">★★★★★</span> <span class="avis-verified" data-i18n="verified3">✔ Achat vérifié</span><p data-i18n="avis3">« Formation très claire, j'ai déjà commencé mon business. Merci Thiboost ! »</p></div></div>
+    </div>
+  </div>
+  <div class="grid-2">
+    <div class="section" id="localisation">
+      <h2 data-i18n="locTitle">📍 Adresse & Localisation</h2>
+      <img src="boutique.jpg" alt="Thiboost Nkolbisson Yaoundé" class="map-img" onerror="this.style.display='none';">
+      <div class="info-line"><span class="info-icon">🏢</span><div><b data-i18n="locName">Thiboost - NP ✔ Établissement Vérifié</b>Nkolbisson, Yaoundé<br>Région du Centre, Cameroun</div></div>
+      <div class="info-line"><span class="info-icon">📌</span><div><b data-i18n="locQuartier">Quartier</b>Nkolbisson - Yaoundé<br><span data-i18n="locQuartierSub">En face du carrefour principal</span></div></div>
+      <div class="info-line"><span class="info-icon">📞</span><div><b data-i18n="locPhone">Téléphone / WhatsApp</b><b style="color:#16A34A; font-size:15px;">+237 690 37 64 52</b><span data-i18n="locPhoneSub">Disponible 7j/7 • Réponse en 10 min</span></div></div>
+      <div class="info-line"><span class="info-icon">✉️</span><div><b>Email</b>contact@thiboost.online</div></div>
+      <div class="info-line"><span class="info-icon">🌐</span><div><b data-i18n="locWeb">Site Web</b>www.thiboost.online</div></div>
+      <a class="btn-map" href="https://www.google.com/maps/search/?api=1&query=Thiboost+Nkolbisson+Yaoundé+Cameroun" target="_blank" data-i18n="btnMap">🗺️ Voir sur Google Maps →</a>
+      <a class="btn-whatsapp" href="https://wa.me/237690376452?text=Bonjour%20Thiboost%2C%20je%20veux%20recharger%20mon%20compte%20!" target="_blank" data-i18n="btnWa">💬 WhatsApp : 690 37 64 52</a>
+    </div>
+    <div>
+      <div class="section" id="horaires">
+        <h2 data-i18n="hoursTitle">🕒 Nos Horaires</h2>
+        <div class="hours"><b><span class="dot-live"></span><span data-i18n="openNow">Ouvert actuellement</span></b><br><span data-i18n="hoursText">Lundi - Samedi : 08h00 - 20h00<br>Dimanche : 10h00 - 18h00<br>Service en ligne : 24h/24 - 7j/7<br>Réponse WhatsApp en moins de 10 min</span><br><br>📍 <b>Nkolbisson, Yaoundé</b><br>📞 <b>690 37 64 52</b></div>
+      </div>
+      <div class="section" style="background: linear-gradient(135deg, #4F46E5, #2563EB); color: white; border: none; text-align: center;">
+        <h2 style="color: white;" data-i18n="ctaTitle">🚀 Prêt à commencer ?</h2>
+        <p style="font-size: 13.5px; line-height: 1.6; opacity: 0.95;" data-i18n="ctaText">Recharge ton compte dès maintenant ou écris-nous sur WhatsApp pour une commande rapide.</p>
+        <a href="https://wa.me/237690376452" target="_blank" style="display: block; background: white; color: #4F46E5; text-decoration: none; padding: 14px; border-radius: 12px; font-weight: bold; margin-top: 14px; font-size: 14px;" data-i18n="ctaBtn">💬 Commander sur WhatsApp →</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <b>THIBOOST - NKOLBISSON YAOUNDÉ ✔</b><br>
+  <span data-i18n="footerRights">Thiboost © 2026 - Tous droits réservés</span><br>
+  Nkolbisson • Yaoundé • Cameroun • thiboost.online<br>
+  WhatsApp : +237 690 37 64 52 • contact@thiboost.online<br>
+  <button onclick="document.getElementById('themeBtn').click()" style="margin-top: 10px; background: white; color: #0F172A; border: none; padding: 8px 14px; border-radius: 20px; font-weight: bold; cursor: pointer; font-size: 12px;" data-i18n="footerTheme">🌙 / ☀️ Changer de mode</button>
+  <button onclick="document.getElementById('langBtn').click()" style="margin-top: 10px; margin-left: 6px; background: #4F46E5; color: white; border: none; padding: 8px 14px; border-radius: 20px; font-weight: bold; cursor: pointer; font-size: 12px;" data-i18n="footerLang">🇫🇷 / 🇬🇧 Changer de langue</button>
+</footer>
+
+<button id="themeFloat" class="theme-float" title="Mode sombre / clair">🌙</button>
+
+<div id="notif" class="notif">
+  <div class="notif-ico">🎉</div>
+  <div><b id="notifTitle">Emmanuel • Yaoundé vient de recharger 5000 FCFA</b><span data-i18n="notifSub">✔ Commande vérifiée • Il y a 2 min • Via MTN MoMo</span></div>
+</div>
+
+<script>
+  // ===== DICTIONNAIRE FR / EN =====
+  const translations = {
+    fr: {
+      topSub: "Nkolbisson • Yaoundé ✔ Vérifié", navServices: "Services", navAvis: "Avis", navLoc: "Localisation", navHours: "Horaires",
+      heroPill: "🔥 N°1 DES PRODUITS DIGITAUX À YAOUNDÉ", heroTitle1: "Bienvenue sur", heroTitle2: "Recharge. Booste. Réussis.",
+      heroDesc: "Ta plateforme de produits digitaux à Nkolbisson, Yaoundé. Recharge dès 200 FCFA, Boost TikTok, Formations, Création de sites. Rapide, sécurisé, 7j/7.",
+      stars: "4.9/5 • 2 347 avis vérifiés", badgeVerified: "✅ Vérifié", badgeTop: "🏆 N°1 à Yaoundé", badgeSecure: "🔒 Paiement Sécurisé",
+      offline: "Pas de connexion internet", count1: "Clients satisfaits", count2: "Commandes livrées", count3: "Livraison rapide",
+      btnIphone: " Ouvrir Thiboost →", btnAndroid: "📥 Télécharger l'App Thiboost (APK)", btnWait: "En attente de connexion...",
+      instIphoneTitle: "Sur iPhone :", instIphoneText: "1️⃣ Clique sur « Ouvrir Thiboost »<br>2️⃣ Partager ⬆️ > Sur l'écran d'accueil > Ajouter",
+      instAndroidTitle: "Sur Android :", instAndroidText: "1️⃣ Clique sur « Télécharger l'App (APK) »<br>2️⃣ Ouvre Thiboost.apk<br>3️⃣ Installer > Autorise « Sources inconnues »",
+      free: "Gratuit", noVirus: "✔ Vérifié sans virus",
+      rechargeTitle: "🎁 Pour les membres", rechargeSub: "Recharge ton compte facilement", rechargePrice: "À partir de 200 FCFA",
+      secureTitle: "🔒 100% Sécurisé & Fiable", secureText: "MTN MoMo & Orange Money vérifiés. Ton argent est en sécurité. Remboursement garanti si problème.",
+      galleryTitle: "📸 Nos Réalisations & Offres", slide1Title: "💳 Recharge 200 FCFA", slide2Title: "🚀 Boost TikTok & FB", slide2Sub: "Abonnés • Likes • Vues", slide3Title: "🎓 Formations", slide3Sub: "Business en ligne<br>Yaoundé - Cameroun",
+      slide1Title2: "💳 Recharge 200 FCFA", slide2Title2: "🚀 Boost TikTok & FB", slide2Sub2: "Abonnés • Likes • Vues", slide3Title2: "🎓 Formations", slide3Sub2: "Business en ligne<br>Yaoundé - Cameroun",
+      carouselHint: "👈 Fais défiler • Touche pour mettre en pause",
+      servicesTitle: "✨ Nos Services Disponibles",
+      s1Title: "Recharge de Compte", s1Sub: "À partir de 200 FCFA<br>MTN • Orange",
+      s2Title: "Produits Digitaux", s2Sub: "Comptes, abonnements<br>& outils en ligne",
+      s3Title: "Boost Réseaux Sociaux", s3Sub: "Abonnés, likes<br>vues & partages",
+      s4Title: "Formations", s4Sub: "Business en ligne<br>& marketing digital",
+      s5Title: "Création de Sites", s5Sub: "Site vitrine, boutique<br>& app mobile",
+      s6Title: "Design & Logo", s6Sub: "Logo, flyer, affiche<br>professionnelle",
+      avisTitle: "💬 Ce que disent nos clients", verified: "✔ Achat vérifié", verified2: "✔ Achat vérifié", verified3: "✔ Achat vérifié",
+      avis1: "« J'ai rechargé 1000 FCFA en 2 minutes, c'était rapide. Thiboost c'est du sérieux ! »",
+      avis2: "« Mon boost TikTok est arrivé en 10 min. Service client très gentil sur WhatsApp. »",
+      avis3: "« Formation très claire, j'ai déjà commencé mon business. Merci Thiboost ! »",
+      locTitle: "📍 Adresse & Localisation", locName: "Thiboost - NP ✔ Établissement Vérifié", locQuartier: "Quartier", locQuartierSub: "En face du carrefour principal", locPhone: "Téléphone / WhatsApp", locPhoneSub: "Disponible 7j/7 • Réponse en 10 min", locWeb: "Site Web",
+      btnMap: "🗺️ Voir sur Google Maps →", btnWa: "💬 WhatsApp : 690 37 64 52",
+      hoursTitle: "🕒 Nos Horaires", openNow: "Ouvert actuellement", hoursText: "Lundi - Samedi : 08h00 - 20h00<br>Dimanche : 10h00 - 18h00<br>Service en ligne : 24h/24 - 7j/7<br>Réponse WhatsApp en moins de 10 min",
+      ctaTitle: "🚀 Prêt à commencer ?", ctaText: "Recharge ton compte dès maintenant ou écris-nous sur WhatsApp pour une commande rapide.", ctaBtn: "💬 Commander sur WhatsApp →",
+      footerRights: "Thiboost © 2026 - Tous droits réservés", footerTheme: "🌙 / ☀️ Changer de mode", footerLang: "🇫🇷 / 🇬🇧 Changer de langue", notifSub: "✔ Commande vérifiée • Il y a 2 min • Via MTN MoMo"
+    },
+    en: {
+      topSub: "Nkolbisson • Yaoundé ✔ Verified", navServices: "Services", navAvis: "Reviews", navLoc: "Location", navHours: "Hours",
+      heroPill: "🔥 N°1 DIGITAL PRODUCTS IN YAOUNDÉ", heroTitle1: "Welcome to", heroTitle2: "Top Up. Boost. Succeed.",
+      heroDesc: "Your digital products platform in Nkolbisson, Yaoundé. Top up from 200 FCFA, TikTok Boost, Trainings, Website Creation. Fast, secure, 7 days a week.",
+      stars: "4.9/5 • 2,347 verified reviews", badgeVerified: "✅ Verified", badgeTop: "🏆 N°1 in Yaoundé", badgeSecure: "🔒 Secure Payment",
+      offline: "No internet connection", count1: "Happy clients", count2: "Orders delivered", count3: "Fast delivery",
+      btnIphone: " Open Thiboost →", btnAndroid: "📥 Download Thiboost App (APK)", btnWait: "Waiting for connection...",
+      instIphoneTitle: "On iPhone:", instIphoneText: "1️⃣ Click on « Open Thiboost »<br>2️⃣ Share ⬆️ > Add to Home Screen",
+      instAndroidTitle: "On Android:", instAndroidText: "1️⃣ Click on « Download App (APK) »<br>2️⃣ Open Thiboost.apk<br>3️⃣ Install > Allow « Unknown sources »",
+      free: "Free", noVirus: "✔ Verified virus-free",
+      rechargeTitle: "🎁 For members", rechargeSub: "Top up your account easily", rechargePrice: "From 200 FCFA",
+      secureTitle: "🔒 100% Secure & Reliable", secureText: "Verified MTN MoMo & Orange Money. Your money is safe. Refund guaranteed if problem.",
+      galleryTitle: "📸 Our Work & Offers", slide1Title: "💳 Top Up 200 FCFA", slide2Title: "🚀 TikTok & FB Boost", slide2Sub: "Followers • Likes • Views", slide3Title: "🎓 Trainings", slide3Sub: "Online business<br>Yaoundé - Cameroon",
+      slide1Title2: "💳 Top Up 200 FCFA", slide2Title2: "🚀 TikTok & FB Boost", slide2Sub2: "Followers • Likes • Views", slide3Title2: "🎓 Trainings", slide3Sub2: "Online business<br>Yaoundé - Cameroon",
+      carouselHint: "👈 Scroll • Tap to pause",
+      servicesTitle: "✨ Our Available Services",
+      s1Title: "Account Top Up", s1Sub: "From 200 FCFA<br>MTN • Orange",
+      s2Title: "Digital Products", s2Sub: "Accounts, subscriptions<br>& online tools",
+      s3Title: "Social Media Boost", s3Sub: "Followers, likes<br>views & shares",
+      s4Title: "Trainings", s4Sub: "Online business<br>& digital marketing",
+      s5Title: "Website Creation", s5Sub: "Showcase site, shop<br>& mobile app",
+      s6Title: "Design & Logo", s6Sub: "Logo, flyer, poster<br>professional",
+      avisTitle: "💬 What our clients say", verified: "✔ Verified purchase", verified2: "✔ Verified purchase", verified3: "✔ Verified purchase",
+      avis1: "« I topped up 1000 FCFA in 2 minutes, it was fast. Thiboost is serious! »",
+      avis2: "« My TikTok boost arrived in 10 min. Very kind customer service on WhatsApp. »",
+      avis3: "« Very clear training, I already started my business. Thank you Thiboost! »",
+      locTitle: "📍 Address & Location", locName: "Thiboost - NP ✔ Verified Business", locQuartier: "Area", locQuartierSub: "Opposite the main crossroads", locPhone: "Phone / WhatsApp", locPhoneSub: "Available 7/7 • Reply in 10 min", locWeb: "Website",
+      btnMap: "🗺️ View on Google Maps →", btnWa: "💬 WhatsApp: 690 37 64 52",
+      hoursTitle: "🕒 Our Hours", openNow: "Open now", hoursText: "Monday - Saturday: 08:00 - 20:00<br>Sunday: 10:00 - 18:00<br>Online service: 24/7<br>WhatsApp reply in less than 10 min",
+      ctaTitle: "🚀 Ready to start?", ctaText: "Top up your account now or write to us on WhatsApp for a fast order.", ctaBtn: "💬 Order on WhatsApp →",
+      footerRights: "Thiboost © 2026 - All rights reserved", footerTheme: "🌙 / ☀️ Change mode", footerLang: "🇫🇷 / 🇬🇧 Change language", notifSub: "✔ Verified order • 2 min ago • Via MTN MoMo"
+    }
+  };
+
+  // ===== LANGUE FR / EN =====
+  const langBtn = document.getElementById('langBtn');
+  const langFR = document.getElementById('langFR');
+  const langEN = document.getElementById('langEN');
+  let currentLang = 'fr';
+  function applyLang(lang) {
+    currentLang = lang;
+    document.documentElement.lang = lang;
+    const dict = translations[lang];
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const key = el.getAttribute('data-i18n');
+      if (dict[key]) el.innerHTML = dict[key];
+    });
+    langFR.classList.toggle('active', lang === 'fr');
+    langEN.classList.toggle('active', lang === 'en');
+    try { localStorage.setItem('thiboost-lang', lang); } catch(e) {}
+  }
+  function toggleLang() { applyLang(currentLang === 'fr' ? 'en' : 'fr'); }
+  langBtn.addEventListener('click', toggleLang);
+  let savedLang = null;
+  try { savedLang = localStorage.getItem('thiboost-lang'); } catch(e) {}
+  if (savedLang && translations[savedLang]) { applyLang(savedLang); }
+  else if (navigator.language && navigator.language.startsWith('en')) { applyLang('en'); }
+  else { applyLang('fr'); }
+
+  // ===== MODE SOMBRE / CLAIR =====
+  const html = document.documentElement;
+  const themeBtn = document.getElementById('themeBtn');
+  const themeFloat = document.getElementById('themeFloat');
+  function applyTheme(theme) {
+    html.setAttribute('data-theme', theme);
+    let icon = theme === 'dark' ? '☀️' : '🌙';
+    themeBtn.textContent = icon;
+    themeFloat.textContent = icon;
+    try { localStorage.setItem('thiboost-theme', theme); } catch(e) {}
+  }
+  function toggleTheme() { let current = html.getAttribute('data-theme') || 'light'; applyTheme(current === 'dark' ? 'light' : 'dark'); }
+  themeBtn.addEventListener('click', toggleTheme);
+  themeFloat.addEventListener('click', toggleTheme);
+  let savedTheme = null;
+  try { savedTheme = localStorage.getItem('thiboost-theme'); } catch(e) {}
+  if (savedTheme) { applyTheme(savedTheme); }
+  else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) { applyTheme('dark'); }
+  else { applyTheme('light'); }
+
+  const lienApp = "https://thiboost-client-registre-plateforme-de-produits-digitaux-propul.ai.studio/";
+  const status = document.getElementById('status');
+  const btnIphone = document.getElementById('btnIphone');
+  const btnAndroid = document.getElementById('btnAndroid');
+  const btnWait = document.getElementById('btnWait');
+  const instIphone = document.getElementById('instIphone');
+  const instAndroid = document.getElementById('instAndroid');
+  const apkInfo = document.getElementById('apkInfo');
+  const badge = document.getElementById('badgeDevice');
+  const isIphone = /iPhone|iPad|iPod/i.test(navigator.userAgent);
+  const isAndroid = /Android/i.test(navigator.userAgent);
+  function afficherBoutons() {
+    btnIphone.style.display = 'none'; btnAndroid.style.display = 'none'; btnWait.style.display = 'none'; instIphone.style.display = 'none'; instAndroid.style.display = 'none'; apkInfo.style.display = 'none';
+    if (!navigator.onLine) { status.textContent = "● " + (translations[currentLang].offline || "Pas de connexion"); status.className = "status offline"; btnWait.style.display = 'block'; return; }
+    status.textContent = "● " + (currentLang === 'en' ? "Connection restored" : "Connexion rétablie"); status.className = "status online";
+    if (isIphone) { badge.textContent = "🍎 VERSION IPHONE"; btnIphone.style.display = 'block'; instIphone.style.display = 'block'; }
+    else if (isAndroid) { badge.textContent = "🤖 VERSION ANDROID • APK"; btnAndroid.style.display = 'block'; instAndroid.style.display = 'block'; apkInfo.style.display = 'block'; }
+    else { badge.textContent = "THIBOOST • NKOLBISSON YAOUNDÉ"; btnIphone.style.display = 'block'; btnAndroid.style.display = 'block'; instIphone.style.display = 'block'; instAndroid.style.display = 'block'; apkInfo.style.display = 'block'; }
+  }
+  window.addEventListener('online', afficherBoutons); window.addEventListener('offline', afficherBoutons); afficherBoutons();
+  btnIphone.addEventListener('click', function() { if (navigator.onLine) { window.location.href = lienApp; } });
+  btnAndroid.addEventListener('click', function() { btnAndroid.textContent = currentLang === 'en' ? "⏳ Downloading Thiboost.apk..." : "⏳ Téléchargement de Thiboost.apk..."; setTimeout(() => { applyLang(currentLang); }, 4000); });
+  function animateCounter(id, target, duration) { let start = 0; let step = target / (duration / 20); let el = document.getElementById(id); let timer = setInterval(() => { start += step; if (start >= target) { el.textContent = target.toLocaleString('fr-FR'); clearInterval(timer); } else { el.textContent = Math.floor(start).toLocaleString('fr-FR'); } }, 20); }
+  animateCounter('c1', 2347, 1500); animateCounter('c2', 5812, 1800); animateCounter('c3', 10, 1000);
+  const prenoms = ["Emmanuel • Yaoundé", "Sarah • Odza", "Junior • Nkolbisson", "Mélanie • Mvog-Mbi", "Yannick • Biyem-Assi", "Grace • Nkolbisson", "Dorian • Essos"];
+  const actionsFR = ["vient de recharger 5000 FCFA", "vient de commander un Boost TikTok", "vient de recharger 2000 FCFA", "vient de s'inscrire à la Formation", "vient de commander un Logo", "vient de recharger 10000 FCFA"];
+  const actionsEN = ["just topped up 5000 FCFA", "just ordered a TikTok Boost", "just topped up 2000 FCFA", "just joined the Training", "just ordered a Logo", "just topped up 10000 FCFA"];
+  const notif = document.getElementById('notif'); const notifTitle = document.getElementById('notifTitle');
+  function showNotif() { let p = prenoms[Math.floor(Math.random() * prenoms.length)]; let acts = currentLang === 'en' ? actionsEN : actionsFR; let a = acts[Math.floor(Math.random() * acts.length)]; notifTitle.textContent = p + " " + a; notif.style.display = 'flex'; notif.style.animation = 'none'; void notif.offsetWidth; notif.style.animation = 'slideNotif 5s ease forwards'; setTimeout(() => { notif.style.display = 'none'; }, 5000); }
+  setTimeout(showNotif, 3000); setInterval(showNotif, 12000);
+  if ('serviceWorker' in navigator) { navigator.serviceWorker.register('sw.js'); }
+</script>
+</body>
+</html>

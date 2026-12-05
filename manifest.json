@@ -1,0 +1,10 @@
+{
+  "name": "Thiboost - Nkolbisson Yaoundé",
+  "short_name": "Thiboost",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F172A",
+  "theme_color": "#4F46E5",
+  "description": "Thiboost - Produits Digitaux à Nkolbisson Yaoundé Cameroun. WhatsApp 690376452",
+  "icons": [{ "src": "logo.png", "sizes": "512x512", "type": "image/png" }]
+}
