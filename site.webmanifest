@@ -1,0 +1,17 @@
+{
+  "name": "ThiBoost NP",
+  "short_name": "ThiBoost",
+  "description": "Plateforme de produits digitaux et formations",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070913",
+  "theme_color": "#070913",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "thiboost.png",
+      "sizes": "160x160",
+      "type": "image/png"
+    }
+  ]
+}
