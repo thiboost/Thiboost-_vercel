@@ -158,34 +158,27 @@
 
         <!-- Canvas de particules interactives -->
         <canvas id="bg-particles" class="absolute inset-0 w-full h-full opacity-70"></canvas>
-
-        <!-- Halos lumineux animés -->
-        <div class="absolute -top-40 -left-40 w-96 h-96 bg-indigo-600/25 rounded-full blur-[120px] animate-pulse-glow"></div>
-        <div class="absolute top-1/3 -right-40 w-[500px] h-[500px] bg-pink-600/20 rounded-full blur-[140px] animate-pulse-glow" style="animation-delay: 2s;"></div>
-        <div class="absolute -bottom-40 left-1/3 w-96 h-96 bg-cyan-500/20 rounded-full blur-[120px]"></div>
     </div>
 
     <!-- ========================================== -->
-    <!-- NAVIGATION                                 -->
+    <!-- BARRE DE NAVIGATION                        -->
     <!-- ========================================== -->
-    <nav class="fixed top-0 w-full z-50 glass-nav transition-all duration-300">
+    <nav class="fixed top-0 inset-x-0 z-40 glass-nav">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-20">
+            <div class="flex items-center justify-between h-20">
                 
-                <!-- ZONE LOGO : Remplacez la balise <img> par le chemin de votre logo -->
+                <!-- ZONE LOGO : thiboost.png -->
                 <a href="#" class="flex items-center gap-3 group">
-                    <div class="relative w-11 h-11 rounded-2xl bg-gradient-to-tr from-indigo-500 to-pink-500 p-0.5 shadow-lg group-hover:scale-105 transition-transform">
-                        <div class="w-full h-full bg-brand-dark rounded-[14px] flex items-center justify-center overflow-hidden">
-                            <!-- VOTRE LOGO : logo.png -->
-                            <img src="logo.png" 
+                    <div class="relative w-12 h-12 rounded-full bg-gradient-to-tr from-amber-500 via-yellow-300 to-amber-600 p-0.5 shadow-lg shadow-amber-500/20 group-hover:scale-105 transition-transform">
+                        <div class="w-full h-full bg-[#111318] rounded-full flex items-center justify-center overflow-hidden">
+                            <!-- Placez votre fichier thiboost.png dans le même dossier -->
+                            <img src="thiboost.png" 
                                  alt="Logo ThiBoost NP" 
-                                 class="w-full h-full object-cover"
-                                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                            <span class="hidden text-indigo-400 font-display font-bold text-lg">TB</span>
+                                 class="w-full h-full object-cover">
                         </div>
                     </div>
                     <span class="font-display font-extrabold text-xl tracking-tight text-white">
-                        ThiBoost <span class="text-gradient">NP</span>
+                        ThiBoost <span class="bg-gradient-to-r from-amber-300 via-yellow-200 to-amber-500 bg-clip-text text-transparent">NP</span>
                     </span>
                 </a>
 
@@ -292,18 +285,17 @@
                         <!-- IMAGE PRINCIPALE : slide1.png -->
                         <img id="hero-phone-img" 
                              src="slide1.png" 
-                             onerror="this.src='https://placehold.co/600x1200/0F1326/6366F1?text=slide1.png'"
                              alt="Aperçu ThiBoost NP" 
                              class="w-full h-full object-cover transition-opacity duration-500">
 
                         <!-- Badge flottant sur le téléphone -->
-                        <div class="absolute bottom-6 left-4 right-4 p-3.5 rounded-2xl bg-slate-900/90 backdrop-blur-md border border-white/15 shadow-lg flex items-center gap-3">
-                            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-500 to-pink-500 flex items-center justify-center text-white font-bold shrink-0">
-                                <i class="fa-solid fa-gem"></i>
+                        <div class="absolute bottom-6 left-4 right-4 p-3.5 rounded-2xl bg-slate-900/90 backdrop-blur-md border border-amber-400/25 shadow-lg flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-[#111318] border border-amber-400/50 overflow-hidden flex items-center justify-center shrink-0">
+                                <img src="thiboost.png" alt="ThiBoost NP" class="w-full h-full object-cover">
                             </div>
                             <div class="text-left">
                                 <p class="text-xs font-bold text-white">ThiBoost NP</p>
-                                <p class="text-[11px] text-cyan-400">Catalogue Digital & Espace Client</p>
+                                <p class="text-[11px] text-amber-300">Catalogue Digital & Espace Client</p>
                             </div>
                         </div>
                     </div>
@@ -369,9 +361,9 @@
                                 Maîtrisez HTML/CSS, JavaScript, Python, React et la création d'applications mobiles modernes de A à Z.
                             </p>
                         </div>
-                        <a href="https://thiboost-client-registre-plateforme-de-produits-digitaux-propul.ai.studio" target="_blank" class="w-full py-3 rounded-xl bg-white/5 hover:bg-indigo-600 text-white font-semibold text-sm text-center border border-white/10 hover:border-indigo-500 transition-all flex items-center justify-center gap-2">
+                        <a href="https://wa.me/237690376452?text=Bonjour%20ThiBoost%20NP%2C%20je%20souhaite%20acc%C3%A9der%20au%20programme%20D%C3%A9veloppement%20Web%20%26%20Mobile." target="_blank" rel="noopener noreferrer" class="w-full py-3 rounded-xl bg-white/5 hover:bg-emerald-600 text-white font-semibold text-sm text-center border border-white/10 hover:border-emerald-500 transition-all flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-base"></i>
                             <span>Accéder au programme</span>
-                            <i class="fa-solid fa-arrow-right text-xs"></i>
                         </a>
                     </div>
                 </div>
@@ -395,9 +387,9 @@
                                 Tests d'intrusion, sécurité réseau, analyse de vulnérabilités Kali Linux et protection des systèmes web.
                             </p>
                         </div>
-                        <a href="https://thiboost-client-registre-plateforme-de-produits-digitaux-propul.ai.studio" target="_blank" class="w-full py-3 rounded-xl bg-white/5 hover:bg-emerald-600 text-white font-semibold text-sm text-center border border-white/10 hover:border-emerald-500 transition-all flex items-center justify-center gap-2">
+                        <a href="https://wa.me/237690376452?text=Bonjour%20ThiBoost%20NP%2C%20je%20souhaite%20acc%C3%A9der%20au%20programme%20Pentesting%20%26%20Hacking%20%C3%89thique." target="_blank" rel="noopener noreferrer" class="w-full py-3 rounded-xl bg-white/5 hover:bg-emerald-600 text-white font-semibold text-sm text-center border border-white/10 hover:border-emerald-500 transition-all flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-base"></i>
                             <span>Accéder au programme</span>
-                            <i class="fa-solid fa-arrow-right text-xs"></i>
                         </a>
                     </div>
                 </div>
@@ -421,9 +413,9 @@
                                 Premiere Pro, After Effects, CapCut Pro, étalonnage cinéma et création de contenus viraux haute qualité.
                             </p>
                         </div>
-                        <a href="https://thiboost-client-registre-plateforme-de-produits-digitaux-propul.ai.studio" target="_blank" class="w-full py-3 rounded-xl bg-white/5 hover:bg-pink-600 text-white font-semibold text-sm text-center border border-white/10 hover:border-pink-500 transition-all flex items-center justify-center gap-2">
+                        <a href="https://wa.me/237690376452?text=Bonjour%20ThiBoost%20NP%2C%20je%20souhaite%20acc%C3%A9der%20au%20programme%20Montage%20Vid%C3%A9o%20%26%20Effets%20Visuels." target="_blank" rel="noopener noreferrer" class="w-full py-3 rounded-xl bg-white/5 hover:bg-emerald-600 text-white font-semibold text-sm text-center border border-white/10 hover:border-emerald-500 transition-all flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-base"></i>
                             <span>Accéder au programme</span>
-                            <i class="fa-solid fa-arrow-right text-xs"></i>
                         </a>
                     </div>
                 </div>
@@ -447,9 +439,9 @@
                                 Photoshop, Illustrator, Figma : créez des identités visuelles percutantes, affiches et interfaces modernes.
                             </p>
                         </div>
-                        <a href="https://thiboost-client-registre-plateforme-de-produits-digitaux-propul.ai.studio" target="_blank" class="w-full py-3 rounded-xl bg-white/5 hover:bg-purple-600 text-white font-semibold text-sm text-center border border-white/10 hover:border-purple-500 transition-all flex items-center justify-center gap-2">
+                        <a href="https://wa.me/237690376452?text=Bonjour%20ThiBoost%20NP%2C%20je%20souhaite%20acc%C3%A9der%20au%20programme%20Infographie%20%26%20Maquettes%20UI%2FUX." target="_blank" rel="noopener noreferrer" class="w-full py-3 rounded-xl bg-white/5 hover:bg-emerald-600 text-white font-semibold text-sm text-center border border-white/10 hover:border-emerald-500 transition-all flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-base"></i>
                             <span>Accéder au programme</span>
-                            <i class="fa-solid fa-arrow-right text-xs"></i>
                         </a>
                     </div>
                 </div>
@@ -473,9 +465,9 @@
                                 Prompt engineering avancé, génération de visuels, automatisation de tâches et productivité assistée par IA.
                             </p>
                         </div>
-                        <a href="https://thiboost-client-registre-plateforme-de-produits-digitaux-propul.ai.studio" target="_blank" class="w-full py-3 rounded-xl bg-white/5 hover:bg-cyan-600 text-white font-semibold text-sm text-center border border-white/10 hover:border-cyan-500 transition-all flex items-center justify-center gap-2">
+                        <a href="https://wa.me/237690376452?text=Bonjour%20ThiBoost%20NP%2C%20je%20souhaite%20acc%C3%A9der%20au%20programme%20Ma%C3%AEtrise%20de%20l%27IA%20%26%20Automatisation." target="_blank" rel="noopener noreferrer" class="w-full py-3 rounded-xl bg-white/5 hover:bg-emerald-600 text-white font-semibold text-sm text-center border border-white/10 hover:border-emerald-500 transition-all flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-base"></i>
                             <span>Accéder au programme</span>
-                            <i class="fa-solid fa-arrow-right text-xs"></i>
                         </a>
                     </div>
                 </div>
@@ -499,9 +491,9 @@
                                 Guides pratiques, codes sources prêts à déployer, packs graphiques et outils numériques livrés instantanément.
                             </p>
                         </div>
-                        <a href="https://thiboost-client-registre-plateforme-de-produits-digitaux-propul.ai.studio" target="_blank" class="w-full py-3 rounded-xl bg-white/5 hover:bg-amber-600 text-white font-semibold text-sm text-center border border-white/10 hover:border-amber-500 transition-all flex items-center justify-center gap-2">
-                            <span>Explorer le catalogue</span>
-                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        <a href="https://wa.me/237690376452?text=Bonjour%20ThiBoost%20NP%2C%20je%20souhaite%20explorer%20le%20catalogue%20E-books%2C%20Templates%20%26%20Licences." target="_blank" rel="noopener noreferrer" class="w-full py-3 rounded-xl bg-white/5 hover:bg-emerald-600 text-white font-semibold text-sm text-center border border-white/10 hover:border-emerald-500 transition-all flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-base"></i>
+                            <span>Accéder au programme</span>
                         </a>
                     </div>
                 </div>
@@ -532,7 +524,6 @@
                 <div class="glass-card rounded-3xl p-3 reveal">
                     <div class="rounded-2xl overflow-hidden aspect-[9/16] bg-slate-900 mb-3 relative group">
                         <img src="slide1.png" 
-                             onerror="this.src='https://placehold.co/540x960/0F1326/38BDF8?text=slide1.png'"
                              alt="Slide 1 - Accueil ThiBoost NP" 
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                     </div>
@@ -544,7 +535,6 @@
                 <div class="glass-card rounded-3xl p-3 reveal" style="transition-delay: 100ms;">
                     <div class="rounded-2xl overflow-hidden aspect-[9/16] bg-slate-900 mb-3 relative group">
                         <img src="slide2.png" 
-                             onerror="this.src='https://placehold.co/540x960/0F1326/818CF8?text=slide2.png'"
                              alt="Slide 2 - Catalogue Digital" 
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                     </div>
@@ -556,7 +546,6 @@
                 <div class="glass-card rounded-3xl p-3 reveal" style="transition-delay: 200ms;">
                     <div class="rounded-2xl overflow-hidden aspect-[9/16] bg-slate-900 mb-3 relative group">
                         <img src="slide3.png" 
-                             onerror="this.src='https://placehold.co/540x960/0F1326/F472B6?text=slide3.png'"
                              alt="Slide 3 - Commande Rapide" 
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                     </div>
@@ -568,7 +557,6 @@
                 <div class="glass-card rounded-3xl p-3 reveal" style="transition-delay: 300ms;">
                     <div class="rounded-2xl overflow-hidden aspect-[9/16] bg-slate-900 mb-3 relative group">
                         <img src="slide4.png" 
-                             onerror="this.src='https://placehold.co/540x960/0F1326/34D399?text=slide4.png'"
                              alt="Slide 4 - Registre Client" 
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                     </div>
@@ -580,7 +568,6 @@
                 <div class="glass-card rounded-3xl p-3 reveal" style="transition-delay: 400ms;">
                     <div class="rounded-2xl overflow-hidden aspect-[9/16] bg-slate-900 mb-3 relative group">
                         <img src="slide5.png" 
-                             onerror="this.src='https://placehold.co/540x960/0F1326/FBBF24?text=slide5.png'"
                              alt="Slide 5 - Espace Personnel" 
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                     </div>
@@ -697,7 +684,10 @@
     <footer class="relative z-10 py-12 border-t border-white/10 text-center sm:text-left">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
             <div class="flex items-center gap-3">
-                <span class="font-display font-extrabold text-xl text-white">ThiBoost <span class="text-gradient">NP</span></span>
+                <div class="w-9 h-9 rounded-full border border-amber-400/50 overflow-hidden bg-[#111318] shrink-0">
+                    <img src="thiboost.png" alt="Logo ThiBoost NP" class="w-full h-full object-cover">
+                </div>
+                <span class="font-display font-extrabold text-xl text-white">ThiBoost <span class="bg-gradient-to-r from-amber-300 via-yellow-200 to-amber-500 bg-clip-text text-transparent">NP</span></span>
                 <span class="text-slate-500 text-sm">— Plateforme de Produits Digitaux</span>
             </div>
             <div class="flex items-center gap-6 text-sm text-slate-400">
@@ -889,9 +879,6 @@
                 heroImg.style.opacity = '0.4';
                 setTimeout(() => {
                     heroImg.src = slides[currentIndex];
-                    heroImg.onerror = function() {
-                        this.src = `https://placehold.co/600x1200/0F1326/6366F1?text=${slides[currentIndex]}`;
-                    };
                     heroImg.style.opacity = '1';
                 }, 250);
             }, 4000);
