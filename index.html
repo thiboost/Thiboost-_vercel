@@ -1,445 +1,1004 @@
+
 <!DOCTYPE html>
-<html lang="fr" data-theme="light">
+<html lang="fr" class="scroll-smooth">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Thiboost - Produits Digitaux | Nkolbisson Yaoundé Cameroun</title>
-<meta name="description" content="Thiboost à Nkolbisson Yaoundé Cameroun. Recharge dès 200 FCFA, Produits Digitaux, Boost, Formations. WhatsApp 690376452.">
-<meta name="keywords" content="thiboost, thiboost cameroun, thiboost yaoundé, thiboost nkolbisson">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://thiboost.online/">
-<meta property="og:title" content="Thiboost - Produits Digitaux | Yaoundé Cameroun">
-<meta property="og:description" content="Recharge dès 200 FCFA • Produits Digitaux • Boost • Formations • Nkolbisson Yaoundé. WhatsApp 690376452">
-<meta property="og:url" content="https://thiboost.online/">
-<meta property="og:image" content="https://thiboost.online/logo.png">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LocalBusiness","name":"Thiboost","telephone":"+237690376452","address":{"@type":"PostalAddress","streetAddress":"Nkolbisson","addressLocality":"Yaoundé","addressCountry":"CM"}}
-</script>
-<link rel="manifest" href="manifest.json">
-<meta name="theme-color" content="#4F46E5">
-<link rel="apple-touch-icon" href="logo.png">
-<link rel="icon" href="logo.png">
-<style>
-    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
-  :root, [data-theme="light"] { --bg: #F8FAFC; --card: #FFFFFF; --card2: #F8FAFC; --text: #0F172A; --text2: #64748B; --text3: #334155; --border: #E2E8F0; --header-bg: rgba(255,255,255,0.96); --hero-overlay: rgba(15,23,42,0.82); --shadow: 0 2px 10px rgba(0,0,0,0.03); }
-  [data-theme="dark"] { --bg: #0F172A; --card: #1E293B; --card2: #0F172A; --text: #F1F5F9; --text2: #94A3B8; --text3: #CBD5E1; --border: #334155; --header-bg: rgba(15,23,42,0.96); --hero-overlay: rgba(0,0,0,0.65); --shadow: 0 2px 10px rgba(0,0,0,0.3); }
-  body { background: var(--bg); min-height: 100vh; color: var(--text); transition: background 0.3s, color 0.3s; }
-  @keyframes fadeUp { from { opacity: 0; transform: translateY(25px); } to { opacity: 1; transform: translateY(0); } }
-  @keyframes floatLogo { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
-  @keyframes pulseGlow { 0% { box-shadow: 0 0 0 0 rgba(79,70,229,0.45); } 70% { box-shadow: 0 0 0 14px rgba(79,70,229,0); } 100% { box-shadow: 0 0 0 0 rgba(79,70,229,0); } }
-  @keyframes shine { 0% { left: -100%; } 100% { left: 160%; } }
-  @keyframes defile { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-  @keyframes clignote { 0%,100% { opacity: 1; } 50% { opacity: 0.3; } }
-  @keyframes slideNotif { 0% { transform: translateY(120%); opacity: 0; } 10% { transform: translateY(0); opacity: 1; } 90% { transform: translateY(0); opacity: 1; } 100% { transform: translateY(120%); opacity: 0; } }
-  @keyframes heartBeat { 0%,100% { transform: scale(1); } 25% { transform: scale(1.15); } 40% { transform: scale(1); } }
-  .topbar { position: sticky; top: 0; z-index: 100; background: var(--header-bg); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; gap: 8px; }
-  .topbar-left { display: flex; align-items: center; gap: 10px; }
-  .topbar-logo { width: 42px; height: 42px; border-radius: 11px; object-fit: cover; }
-  .topbar-left b { font-size: 18px; color: var(--text); line-height: 1; display: block; }
-  .topbar-left span { font-size: 11px; color: var(--text2); }
-  .topbar-nav { display: none; gap: 18px; font-size: 14px; font-weight: 600; }
-  .topbar-nav a { color: var(--text3); text-decoration: none; }
-  .topbar-nav a:hover { color: #4F46E5; }
-  .topbar-right { display: flex; align-items: center; gap: 8px; }
-  .theme-btn { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--border); background: var(--card); cursor: pointer; font-size: 19px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
-  /* BOUTON LANGUE FR / EN */
-  .lang-btn { height: 40px; padding: 0 12px; border-radius: 20px; border: 1px solid var(--border); background: var(--card); color: var(--text); cursor: pointer; font-size: 13px; font-weight: bold; display: flex; align-items: center; gap: 4px; flex-shrink: 0; }
-  .lang-btn .active { background: #4F46E5; color: white; padding: 3px 7px; border-radius: 10px; }
-  .topbar-cta { background: #25D366; color: white; text-decoration: none; font-size: 13px; font-weight: bold; padding: 9px 14px; border-radius: 20px; white-space: nowrap; }
-  .hero { background-image: url('fond.jpg'); background-size: cover; background-position: center; position: relative; padding: 22px 16px 26px; overflow: hidden; }
-  .hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, var(--hero-overlay), rgba(15,23,42,0.92)); }
-  .hero-inner { position: relative; max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; }
-  .hero-text { color: white; text-align: center; animation: fadeUp 0.7s ease; }
-  .hero-text .pill { display: inline-block; background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.25); font-size: 12px; font-weight: bold; padding: 6px 12px; border-radius: 20px; margin-bottom: 12px; }
-  .hero-text h1 { font-size: 30px; line-height: 1.15; margin-bottom: 10px; }
-  .hero-text h1 span { color: #FBBF24; }
-  .hero-text p { font-size: 14.5px; line-height: 1.6; opacity: 0.9; max-width: 520px; margin: 0 auto; }
-  .stars { color: #F59E0B; font-size: 16px; margin: 12px 0 6px; }
-  .stars span { color: white; font-size: 12px; font-weight: bold; margin-left: 4px; }
-  .trust-row { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
-  .trust-badge { background: white; color: #15803D; font-size: 11.5px; font-weight: bold; padding: 6px 10px; border-radius: 20px; }
-  .trust-badge.gold { color: #92400E; }
-  .trust-badge.blue { color: #1D4ED8; }
-  .app-card { background: var(--card); border-radius: 22px; padding: 22px 18px; text-align: center; box-shadow: 0 20px 50px rgba(0,0,0,0.35); animation: fadeUp 0.7s ease 0.15s both; border: 1px solid var(--border); }
-  .logo-img { width: 80px; height: 80px; border-radius: 18px; object-fit: cover; margin: 0 auto 10px; display: block; animation: floatLogo 3s ease-in-out infinite; box-shadow: 0 10px 25px rgba(79,70,229,0.35); }
-  .logo-fallback { width: 80px; height: 80px; background: linear-gradient(135deg, #4F46E5, #2563EB); color: white; font-size: 30px; font-weight: bold; border-radius: 18px; display: flex; align-items: center; justify-content: center; margin: 0 auto 10px; animation: floatLogo 3s ease-in-out infinite; }
-  .badge { display: inline-block; background: #EEF2FF; color: #4F46E5; font-size: 11.5px; font-weight: bold; padding: 6px 12px; border-radius: 20px; margin-bottom: 10px; }
-  .status { padding: 10px; border-radius: 12px; font-size: 13px; font-weight: bold; margin-bottom: 14px; }
-  .offline { background: #FEE2E2; color: #DC2626; }
-  .online { background: #DCFCE7; color: #16A34A; }
-  .counters { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin-bottom: 16px; }
-  .counter-box { background: var(--card2); border: 1px solid var(--border); border-radius: 12px; padding: 9px 4px; }
-  .counter-box b { font-size: 17px; color: #4F46E5; display: block; }
-  .counter-box span { font-size: 11px; color: var(--text2); display: block; margin-top: 2px; line-height: 1.2; }
-  .btn-main { width: 100%; padding: 16px; border: none; border-radius: 14px; font-size: 16px; font-weight: bold; cursor: pointer; color: white; display: none; text-decoration: none; position: relative; overflow: hidden; }
-  .btn-main::after { content: ""; position: absolute; top: 0; left: -100%; width: 50%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent); animation: shine 2.5s infinite; }
-  .btn-iphone { background: #111827; }
-  .btn-android { background: linear-gradient(135deg, #4F46E5, #2563EB); animation: pulseGlow 2s infinite; }
-  .btn-wait { background: #CBD5E1; display: block; cursor: not-allowed; }
-  .instruction { display: none; background: var(--card2); border: 1px solid var(--border); border-radius: 12px; padding: 12px; margin-top: 12px; text-align: left; font-size: 13px; line-height: 1.6; color: var(--text3); }
-  .apk-info { display: none; background: #EFF6FF; border: 1px solid #BFDBFE; border-radius: 12px; padding: 10px; margin-top: 10px; font-size: 12.5px; color: #1E40AF; line-height: 1.5; }
-  [data-theme="dark"] .apk-info { background: #1E3A8A; border-color: #3B82F6; color: #DBEAFE; }
-  .main { max-width: 1100px; margin: 0 auto; padding: 20px 16px 40px; background: var(--bg); }
-  .section { background: var(--card); border-radius: 18px; padding: 18px; margin-bottom: 18px; border: 1px solid var(--border); box-shadow: var(--shadow); }
-  .section h2 { font-size: 18px; margin-bottom: 14px; color: var(--text); }
-  .recharge { background: linear-gradient(135deg, #FFFBEB, #FEF3C7); border: 1px dashed #F59E0B; border-radius: 14px; padding: 14px; position: relative; overflow: hidden; text-align: center; }
-  [data-theme="dark"] .recharge { background: linear-gradient(135deg, #451A03, #78350F); }
-  .recharge::before { content: "🔥 POPULAIRE"; position: absolute; top: 0; right: 0; background: #EF4444; color: white; font-size: 10px; font-weight: bold; padding: 4px 8px; border-bottom-left-radius: 10px; }
-  .recharge b { color: #D97706; font-size: 15px; }
-  .recharge span { display: block; color: #64748B; font-size: 13px; margin-top: 4px; }
-  .recharge .prix { font-size: 22px; font-weight: bold; color: #111827; margin-top: 6px; }
-  [data-theme="dark"] .recharge .prix { color: white; }
-  .carousel-wrap { overflow: hidden; border-radius: 16px; }
-  .carousel-track { display: flex; gap: 10px; width: max-content; animation: defile 18s linear infinite; }
-  .carousel-wrap:hover .carousel-track { animation-play-state: paused; }
-  .carousel-track img { width: 230px; height: 150px; object-fit: cover; border-radius: 14px; flex-shrink: 0; }
-  .carousel-track .slide-text { width: 230px; height: 150px; border-radius: 14px; flex-shrink: 0; background: linear-gradient(135deg, #4F46E5, #2563EB); color: white; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 10px; }
-  .carousel-track .slide-text b { font-size: 15px; }
-  .carousel-track .slide-text span { font-size: 12px; margin-top: 4px; opacity: 0.9; }
-  .carousel-hint { font-size: 12px; color: var(--text2); margin-top: 8px; text-align: center; }
-  .services-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-  .service { background: var(--card2); border: 1px solid var(--border); border-radius: 14px; padding: 16px 10px; text-align: center; transition: transform 0.3s, box-shadow 0.3s; }
-  .service:hover { transform: translateY(-4px); box-shadow: 0 10px 25px rgba(0,0,0,0.12); }
-  .service .s-icon { font-size: 28px; display: block; margin-bottom: 8px; }
-  .service b { font-size: 14px; display: block; line-height: 1.3; color: var(--text); }
-  .service span { font-size: 12px; color: var(--text2); display: block; margin-top: 4px; line-height: 1.4; }
-  .secure { background: #F0FDF4; border: 1px solid #BBF7D0; border-radius: 14px; padding: 12px; display: flex; gap: 10px; align-items: center; margin-top: 14px; }
-  [data-theme="dark"] .secure { background: #14532D; border-color: #22C55E; }
-  .secure .s-ico { font-size: 26px; animation: heartBeat 2s infinite; }
-  .secure b { font-size: 13px; color: #166534; display: block; }
-  [data-theme="dark"] .secure b { color: #BBF7D0; }
-  .secure span { font-size: 12px; color: #475569; line-height: 1.4; display: block; }
-  [data-theme="dark"] .secure span { color: #DCFCE7; }
-  .avis-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
-  .avis-card { background: var(--card2); border: 1px solid var(--border); border-radius: 14px; padding: 12px; display: flex; gap: 10px; }
-  .avis-avatar { width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(135deg, #4F46E5, #EC4899); color: white; display: flex; align-items: center; justify-content: center; font-weight: bold; flex-shrink: 0; }
-  .avis-card b { font-size: 13px; display: block; color: var(--text); }
-  .avis-card .a-stars { color: #F59E0B; font-size: 12px; }
-  .avis-card p { font-size: 12.5px; color: var(--text3); line-height: 1.5; margin-top: 3px; }
-  .avis-verified { font-size: 11px; color: #16A34A; font-weight: bold; }
-  .grid-2 { display: grid; grid-template-columns: 1fr; gap: 18px; }
-  .info-line { display: flex; gap: 10px; margin-bottom: 12px; font-size: 13.5px; line-height: 1.5; color: var(--text3); }
-  .info-line b { color: var(--text); display: block; }
-  .info-icon { font-size: 18px; flex-shrink: 0; }
-  .btn-map { display: block; text-align: center; margin-top: 12px; background: #0F172A; color: white; text-decoration: none; padding: 12px; border-radius: 12px; font-size: 14px; font-weight: bold; }
-  [data-theme="dark"] .btn-map { background: white; color: #0F172A; }
-  .btn-whatsapp { display: block; text-align: center; margin-top: 10px; background: #25D366; color: white; text-decoration: none; padding: 12px; border-radius: 12px; font-size: 14px; font-weight: bold; }
-  .map-img { width: 100%; height: 160px; object-fit: cover; border-radius: 12px; margin-bottom: 12px; display: block; }
-  .hours { font-size: 13px; color: var(--text3); line-height: 1.7; }
-  .hours b { color: #16A34A; }
-  .dot-live { display: inline-block; width: 9px; height: 9px; background: #22C55E; border-radius: 50%; margin-right: 5px; animation: clignote 1.2s infinite; }
-  .footer { background: #0F172A; color: #94A3B8; text-align: center; padding: 22px 16px; font-size: 12.5px; line-height: 1.6; }
-  .footer b { color: white; font-size: 14px; }
-  .notif { position: fixed; bottom: 16px; left: 12px; right: 12px; max-width: 380px; margin: 0 auto; background: var(--card); border: 1px solid var(--border); border-radius: 14px; box-shadow: 0 10px 30px rgba(0,0,0,0.3); padding: 12px; display: none; gap: 10px; align-items: center; z-index: 999; text-align: left; }
-  .notif-ico { width: 42px; height: 42px; border-radius: 50%; background: #DCFCE7; display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
-  .notif b { font-size: 13px; color: var(--text); display: block; }
-  .notif span { font-size: 12px; color: var(--text2); display: block; }
-  .theme-float { position: fixed; bottom: 20px; right: 16px; z-index: 998; width: 52px; height: 52px; border-radius: 50%; border: none; background: var(--text); color: var(--bg); font-size: 22px; cursor: pointer; box-shadow: 0 8px 20px rgba(0,0,0,0.3); display: flex; align-items: center; justify-content: center; }
-  @media (min-width: 768px) {
-    .topbar { padding: 12px 32px; }
-    .topbar-nav { display: flex; }
-    .hero { padding: 40px 32px 50px; }
-    .hero-inner { flex-direction: row; align-items: center; gap: 40px; }
-    .hero-text { text-align: left; flex: 1; }
-    .hero-text h1 { font-size: 46px; }
-    .hero-text p { font-size: 17px; margin: 0; }
-    .hero-text .stars, .trust-row { justify-content: flex-start; }
-    .app-card { width: 380px; flex-shrink: 0; }
-    .main { padding: 28px 32px 50px; }
-    .services-grid { grid-template-columns: repeat(3, 1fr); }
-    .avis-grid { grid-template-columns: repeat(3, 1fr); }
-    .grid-2 { grid-template-columns: 1.2fr 1fr; }
-    .carousel-track img, .carousel-track .slide-text { width: 300px; height: 180px; }
-    .section { padding: 22px; }
-    .theme-float { display: none; }
-  }
-  @media (min-width: 1024px) { .hero-text h1 { font-size: 52px; } }
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ThiBoost NP — Plateforme de Produits Digitaux</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome pour les icônes (Apple, Android, etc.) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#070913',
+                            card: '#0F1326',
+                            primary: '#6366F1',
+                            secondary: '#EC4899',
+                            accent: '#06B6D4'
+                        }
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'float-delayed': 'float 6s ease-in-out 3s infinite',
+                        'pulse-glow': 'pulseGlow 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'spin-slow': 'spin 15s linear infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-16px)' },
+                        },
+                        pulseGlow: {
+                            '0%, 100%': { opacity: 0.4, transform: 'scale(1)' },
+                            '50%': { opacity: 0.8, transform: 'scale(1.05)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Effets visuels avancés et animations de défilement */
+        body {
+            background-color: #070913;
+            color: #F8FAFC;
+            overflow-x: hidden;
+        }
+
+        .glass-nav {
+            background: rgba(7, 9, 19, 0.75);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .glass-card {
+            background: linear-gradient(145deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 100%);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .glass-card:hover {
+            border-color: rgba(99, 102, 241, 0.4);
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px -15px rgba(99, 102, 241, 0.25);
+        }
+
+        .text-gradient {
+            background: linear-gradient(135deg, #38BDF8 0%, #818CF8 50%, #F472B6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .btn-gradient {
+            background: linear-gradient(135deg, #4F46E5 0%, #9333EA 50%, #DB2777 100%);
+            background-size: 200% 200%;
+            transition: all 0.4s ease;
+        }
+
+        .btn-gradient:hover {
+            background-position: right center;
+            box-shadow: 0 10px 30px -5px rgba(147, 51, 234, 0.6);
+            transform: translateY(-2px);
+        }
+
+        /* Révélation au défilement */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Cadre de téléphone réaliste */
+        .phone-mockup {
+            box-shadow: 0 0 0 10px #1E293B, 0 0 0 12px #334155, 0 25px 60px -12px rgba(0, 0, 0, 0.8), 0 0 80px rgba(99, 102, 241, 0.3);
+        }
+
+        /* Grille cybernétique et effets spéciaux en arrière-plan */
+        .cyber-grid {
+            background-size: 50px 50px;
+            background-image: 
+                linear-gradient(to right, rgba(99, 102, 241, 0.08) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(99, 102, 241, 0.08) 1px, transparent 1px);
+            mask-image: radial-gradient(ellipse at center, black 40%, transparent 80%);
+            -webkit-mask-image: radial-gradient(ellipse at center, black 40%, transparent 80%);
+        }
+
+        @keyframes scanline {
+            0% { transform: translateY(-100%); }
+            100% { transform: translateY(100vh); }
+        }
+
+        .scanline-bar {
+            background: linear-gradient(to bottom, transparent, rgba(56, 189, 248, 0.12), transparent);
+            animation: scanline 9s linear infinite;
+        }
+    </style>
 </head>
-<body>
+<body class="antialiased selection:bg-indigo-500 selection:text-white">
 
-<header class="topbar">
-  <div class="topbar-left">
-    <img src="logo.png" class="topbar-logo" alt="Thiboost" onerror="this.style.display='none'">
-    <div><b>THIBOOST</b><span data-i18n="topSub">Nkolbisson • Yaoundé ✔ Vérifié</span></div>
-  </div>
-  <nav class="topbar-nav">
-    <a href="#services" data-i18n="navServices">Services</a>
-    <a href="#avis" data-i18n="navAvis">Avis</a>
-    <a href="#localisation" data-i18n="navLoc">Localisation</a>
-    <a href="#horaires" data-i18n="navHours">Horaires</a>
-  </nav>
-  <div class="topbar-right">
-    <button id="langBtn" class="lang-btn"><span id="langFR" class="active">FR</span> | <span id="langEN">EN</span></button>
-    <button id="themeBtn" class="theme-btn" title="Mode sombre / clair">🌙</button>
-    <a class="topbar-cta" href="https://wa.me/237690376452" target="_blank">💬 690 37 64 52</a>
-  </div>
-</header>
+    <!-- Arrière-plan avec image immersive et effets spéciaux -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+        <!-- Image d'arrière-plan (vous pouvez aussi remplacer par votre fichier bg.jpg) -->
+        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=2070&q=80" 
+             onerror="this.style.display='none'"
+             alt="Arrière-plan technologique ThiBoost NP" 
+             class="w-full h-full object-cover opacity-20 mix-blend-luminosity scale-105 transition-transform duration-1000">
+        
+        <!-- Dégradé d'ambiance sombre -->
+        <div class="absolute inset-0 bg-gradient-to-b from-[#070913]/85 via-[#070913]/90 to-[#070913]"></div>
 
-<section class="hero">
-  <div class="hero-inner">
-    <div class="hero-text">
-      <span class="pill" data-i18n="heroPill">🔥 N°1 DES PRODUITS DIGITAUX À YAOUNDÉ</span>
-      <h1><span data-i18n="heroTitle1">Bienvenue sur</span> <span>Thiboost</span><br><span data-i18n="heroTitle2">Recharge. Booste. Réussis.</span></h1>
-      <p data-i18n="heroDesc">Ta plateforme de produits digitaux à Nkolbisson, Yaoundé. Recharge dès 200 FCFA, Boost TikTok, Formations, Création de sites. Rapide, sécurisé, 7j/7.</p>
-      <div class="stars">★★★★★ <span data-i18n="stars">4.9/5 • 2 347 avis vérifiés</span></div>
-      <div class="trust-row">
-        <span class="trust-badge" data-i18n="badgeVerified">✅ Vérifié</span>
-        <span class="trust-badge gold" data-i18n="badgeTop">🏆 N°1 à Yaoundé</span>
-        <span class="trust-badge blue" data-i18n="badgeSecure">🔒 Paiement Sécurisé</span>
-      </div>
+        <!-- Grille cybernétique et ligne de balayage -->
+        <div class="absolute inset-0 cyber-grid"></div>
+        <div class="absolute inset-x-0 h-40 scanline-bar"></div>
+
+        <!-- Canvas de particules interactives -->
+        <canvas id="bg-particles" class="absolute inset-0 w-full h-full opacity-70"></canvas>
+
+        <!-- Halos lumineux animés -->
+        <div class="absolute -top-40 -left-40 w-96 h-96 bg-indigo-600/25 rounded-full blur-[120px] animate-pulse-glow"></div>
+        <div class="absolute top-1/3 -right-40 w-[500px] h-[500px] bg-pink-600/20 rounded-full blur-[140px] animate-pulse-glow" style="animation-delay: 2s;"></div>
+        <div class="absolute -bottom-40 left-1/3 w-96 h-96 bg-cyan-500/20 rounded-full blur-[120px]"></div>
     </div>
-    <div class="app-card">
-      <img src="logo.png" alt="Thiboost NP" class="logo-img" onerror="this.style.display='none'; document.getElementById('logoFallback').style.display='flex';">
-      <div id="logoFallback" class="logo-fallback" style="display:none;">NP</div>
-      <div class="badge" id="badgeDevice">THIBOOST • NKOLBISSON YAOUNDÉ</div>
-      <div id="status" class="status offline">● <span data-i18n="offline">Pas de connexion internet</span></div>
-      <div class="counters">
-        <div class="counter-box"><b><span id="c1">0</span>+</b><span data-i18n="count1">Clients satisfaits</span></div>
-        <div class="counter-box"><b><span id="c2">0</span>+</b><span data-i18n="count2">Commandes livrées</span></div>
-        <div class="counter-box"><b><span id="c3">0</span> min</b><span data-i18n="count3">Livraison rapide</span></div>
-      </div>
-      <button id="btnIphone" class="btn-main btn-iphone" data-i18n="btnIphone"> Ouvrir Thiboost →</button>
-      <a id="btnAndroid" class="btn-main btn-android" href="thiboost.apk" download="Thiboost.apk" data-i18n="btnAndroid">📥 Télécharger l'App Thiboost (APK)</a>
-      <button id="btnWait" class="btn-main btn-wait" data-i18n="btnWait">En attente de connexion...</button>
-      <div id="instIphone" class="instruction"><b>🍎 <span data-i18n="instIphoneTitle">Sur iPhone :</span></b><br><span data-i18n="instIphoneText">1️⃣ Clique sur « Ouvrir Thiboost »<br>2️⃣ Partager ⬆️ > Sur l'écran d'accueil > Ajouter</span></div>
-      <div id="instAndroid" class="instruction"><b>🤖 <span data-i18n="instAndroidTitle">Sur Android :</span></b><br><span data-i18n="instAndroidText">1️⃣ Clique sur « Télécharger l'App (APK) »<br>2️⃣ Ouvre Thiboost.apk<br>3️⃣ Installer > Autorise « Sources inconnues »</span></div>
-      <div id="apkInfo" class="apk-info">📦 <b>Thiboost.apk</b> • Version 1.0 • Android 7.0+ • <span data-i18n="free">Gratuit</span> • <span style="color:#16A34A;" data-i18n="noVirus">✔ Vérifié sans virus</span></div>
+
+    <!-- ========================================== -->
+    <!-- NAVIGATION                                 -->
+    <!-- ========================================== -->
+    <nav class="fixed top-0 w-full z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                
+                <!-- ZONE LOGO : Remplacez la balise <img> par le chemin de votre logo -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="relative w-11 h-11 rounded-2xl bg-gradient-to-tr from-indigo-500 to-pink-500 p-0.5 shadow-lg group-hover:scale-105 transition-transform">
+                        <div class="w-full h-full bg-brand-dark rounded-[14px] flex items-center justify-center overflow-hidden">
+                            <!-- VOTRE LOGO : logo.png -->
+                            <img src="logo.png" 
+                                 alt="Logo ThiBoost NP" 
+                                 class="w-full h-full object-cover"
+                                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <span class="hidden text-indigo-400 font-display font-bold text-lg">TB</span>
+                        </div>
+                    </div>
+                    <span class="font-display font-extrabold text-xl tracking-tight text-white">
+                        ThiBoost <span class="text-gradient">NP</span>
+                    </span>
+                </a>
+
+                <!-- Liens Navigation Desktop -->
+                <div class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-300">
+                    <a href="#produits" class="hover:text-white transition-colors">Produits Digitaux</a>
+                    <a href="#apercu" class="hover:text-white transition-colors">Aperçu App</a>
+                    <a href="#installation" class="hover:text-white transition-colors">Télécharger</a>
+                </div>
+
+                <!-- Bouton d'action rapide (adapté silencieusement) -->
+                <div>
+                    <button onclick="triggerSmartAction()" class="px-5 py-2.5 rounded-full bg-white/10 hover:bg-white/20 border border-white/15 text-sm font-semibold text-white backdrop-blur-md transition-all flex items-center gap-2 cursor-pointer">
+                        <span id="nav-os-icon"><i class="fa-solid fa-bolt text-cyan-400"></i></span>
+                        <span id="nav-os-text">Accéder à l'App</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========================================== -->
+    <!-- SECTION HÉRO                               -->
+    <!-- ========================================== -->
+    <section class="relative z-10 pt-32 pb-20 lg:pt-44 lg:pb-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+                
+                <!-- Colonne Gauche : Texte & Bouton Intelligent Silencieux -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    
+                    <!-- Badge de présentation -->
+                    <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-indigo-500/10 border border-indigo-400/25 text-indigo-300 text-xs sm:text-sm font-medium mb-6">
+                        <span class="relative flex h-2.5 w-2.5">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-cyan-500"></span>
+                        </span>
+                        <span>Plateforme Officielle de Produits Digitaux</span>
+                    </div>
+
+                    <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl tracking-tight text-white leading-[1.12] mb-6">
+                        Vos produits digitaux accessibles instantanément avec <span class="text-gradient">ThiBoost NP</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-slate-400 max-w-2xl mx-auto lg:mx-0 mb-8 leading-relaxed">
+                        Découvrez, commandez et gérez vos ressources numériques, formations, licences et services digitaux depuis une application rapide, sécurisée et disponible partout.
+                    </p>
+
+                    <!-- ZONE D'ACTION PRINCIPALE (S'adapte silencieusement à l'appareil) -->
+                    <div id="smart-cta-container" class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-6">
+                        <button id="primary-download-btn" onclick="triggerSmartAction()" class="w-full sm:w-auto px-8 py-4 rounded-2xl btn-gradient text-white font-display font-bold text-base sm:text-lg shadow-xl flex items-center justify-center gap-3 cursor-pointer">
+                            <i id="primary-btn-icon" class="fa-solid fa-rocket text-xl"></i>
+                            <span id="primary-btn-label">Obtenir l'application</span>
+                        </button>
+
+                        <a href="https://thiboost-client-registre-plateforme-de-produits-digitaux-propul.ai.studio" target="_blank" class="w-full sm:w-auto px-7 py-4 rounded-2xl glass-card text-slate-200 hover:text-white font-semibold text-base flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-globe text-cyan-400"></i>
+                            <span>Accéder en ligne</span>
+                        </a>
+                    </div>
+
+                    <!-- Choix direct discret -->
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 text-xs sm:text-sm text-slate-400">
+                        <span>Accès direct :</span>
+                        <a href="thiboost.apk" download="thiboost.apk" onclick="showToast('Téléchargement démarré', 'Le fichier thiboost.apk est en cours de téléchargement.')" class="hover:text-emerald-400 underline decoration-slate-600 underline-offset-4 transition-colors flex items-center gap-1.5">
+                            <i class="fa-brands fa-android text-emerald-400"></i> Version Android (APK)
+                        </a>
+                        <span>•</span>
+                        <button onclick="openIosModal()" class="hover:text-sky-400 underline decoration-slate-600 underline-offset-4 transition-colors flex items-center gap-1.5 cursor-pointer">
+                            <i class="fa-brands fa-apple text-slate-200"></i> Installation iPhone
+                        </button>
+                    </div>
+
+                    <!-- Indicateurs de confiance -->
+                    <div class="mt-10 pt-8 border-t border-white/10 grid grid-cols-3 gap-4 max-w-md mx-auto lg:mx-0">
+                        <div>
+                            <div class="font-display font-bold text-2xl text-white">100%</div>
+                            <div class="text-xs text-slate-400">Livraison Digitale</div>
+                        </div>
+                        <div>
+                            <div class="font-display font-bold text-2xl text-cyan-400">Instant</div>
+                            <div class="text-xs text-slate-400">Accès Immédiat</div>
+                        </div>
+                        <div>
+                            <div class="font-display font-bold text-2xl text-pink-400">24/7</div>
+                            <div class="text-xs text-slate-400">Espace Client</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Colonne Droite : Mockup Mobile Flottant avec slide1.png -->
+                <div class="lg:col-span-5 flex justify-center relative">
+                    <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                        <div class="w-72 h-72 sm:w-80 sm:h-80 rounded-full border border-indigo-500/20 animate-spin-slow"></div>
+                        <div class="absolute w-56 h-56 sm:w-64 sm:h-64 rounded-full border border-pink-500/20 animate-spin-slow" style="animation-direction: reverse;"></div>
+                    </div>
+
+                    <!-- CADRE SMARTPHONE (Affiche slide1.png) -->
+                    <div class="relative w-[280px] sm:w-[310px] h-[560px] sm:h-[610px] rounded-[44px] bg-brand-card phone-mockup overflow-hidden animate-float">
+                        <div class="absolute top-3 left-1/2 -translate-x-1/2 w-28 h-6 bg-black rounded-full z-20 flex items-center justify-end px-3">
+                            <div class="w-2.5 h-2.5 rounded-full bg-indigo-950 border border-indigo-500/40"></div>
+                        </div>
+
+                        <!-- IMAGE PRINCIPALE : slide1.png -->
+                        <img id="hero-phone-img" 
+                             src="slide1.png" 
+                             onerror="this.src='https://placehold.co/600x1200/0F1326/6366F1?text=slide1.png'"
+                             alt="Aperçu ThiBoost NP" 
+                             class="w-full h-full object-cover transition-opacity duration-500">
+
+                        <!-- Badge flottant sur le téléphone -->
+                        <div class="absolute bottom-6 left-4 right-4 p-3.5 rounded-2xl bg-slate-900/90 backdrop-blur-md border border-white/15 shadow-lg flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-500 to-pink-500 flex items-center justify-center text-white font-bold shrink-0">
+                                <i class="fa-solid fa-gem"></i>
+                            </div>
+                            <div class="text-left">
+                                <p class="text-xs font-bold text-white">ThiBoost NP</p>
+                                <p class="text-[11px] text-cyan-400">Catalogue Digital & Espace Client</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- À PROPOS DE LA PLATEFORME DIGITALE         -->
+    <!-- ========================================== -->
+    <section id="produits" class="relative z-10 py-24 bg-slate-950/60 backdrop-blur-md border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12 reveal">
+                <span class="text-indigo-400 font-semibold text-sm tracking-wider uppercase">Catalogue & Formations</span>
+                <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mt-2 mb-4">
+                    Nos Produits Digitaux & Formations Pratiques
+                </h2>
+                <p class="text-slate-400">
+                    Développez des compétences recherchées et accédez à des ressources numériques prêtes à l'emploi directement sur ThiBoost NP.
+                </p>
+            </div>
+
+            <!-- Filtres interactifs par domaine -->
+            <div class="flex flex-wrap items-center justify-center gap-2.5 mb-12 reveal">
+                <button onclick="filterProducts('all', this)" class="filter-btn active px-5 py-2 rounded-full text-xs sm:text-sm font-semibold bg-indigo-600 text-white shadow-lg shadow-indigo-500/30 transition-all cursor-pointer">
+                    Tous les domaines
+                </button>
+                <button onclick="filterProducts('dev', this)" class="filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10 transition-all cursor-pointer">
+                    Programmation & Dev
+                </button>
+                <button onclick="filterProducts('cyber', this)" class="filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10 transition-all cursor-pointer">
+                    Pentesting & Cyber
+                </button>
+                <button onclick="filterProducts('media', this)" class="filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10 transition-all cursor-pointer">
+                    Montage & Design
+                </button>
+                <button onclick="filterProducts('outils', this)" class="filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10 transition-all cursor-pointer">
+                    IA, Business & Outils
+                </button>
+            </div>
+
+            <!-- Grille des formations et produits digitaux avec images -->
+            <div id="products-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7">
+                
+                <!-- 1. Programmation & Développement Full-Stack -->
+                <div data-category="dev" class="product-card glass-card rounded-3xl overflow-hidden flex flex-col reveal">
+                    <div class="relative h-48 overflow-hidden bg-slate-900 group">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80" 
+                             onerror="this.src='https://placehold.co/800x450/0F1326/38BDF8?text=Programmation+Full-Stack'"
+                             alt="Formation Programmation" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#0F1326] via-transparent to-transparent"></div>
+                        <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-indigo-600/90 backdrop-blur-md text-white text-xs font-bold">
+                            <i class="fa-solid fa-code mr-1"></i> Programmation
+                        </span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-display font-bold text-xl text-white mb-2">Développement Web & Mobile</h3>
+                            <p class="text-sm text-slate-400 mb-5 leading-relaxed">
+                                Maîtrisez HTML/CSS, JavaScript, Python, React et la création d'applications mobiles modernes de A à Z.
+                            </p>
+                        </div>
+                        <a href="https://thiboost-client-registre-plateforme-de-produits-digitaux-propul.ai.studio" target="_blank" class="w-full py-3 rounded-xl bg-white/5 hover:bg-indigo-600 text-white font-semibold text-sm text-center border border-white/10 hover:border-indigo-500 transition-all flex items-center justify-center gap-2">
+                            <span>Accéder au programme</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 2. Pentesting & Cybersécurité -->
+                <div data-category="cyber" class="product-card glass-card rounded-3xl overflow-hidden flex flex-col reveal" style="transition-delay: 100ms;">
+                    <div class="relative h-48 overflow-hidden bg-slate-900 group">
+                        <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80" 
+                             onerror="this.src='https://placehold.co/800x450/0F1326/10B981?text=Pentesting+%26+Cyber'"
+                             alt="Formation Pentesting" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#0F1326] via-transparent to-transparent"></div>
+                        <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-emerald-600/90 backdrop-blur-md text-white text-xs font-bold">
+                            <i class="fa-solid fa-shield-halved mr-1"></i> Pentesting
+                        </span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-display font-bold text-xl text-white mb-2">Pentesting & Hacking Éthique</h3>
+                            <p class="text-sm text-slate-400 mb-5 leading-relaxed">
+                                Tests d'intrusion, sécurité réseau, analyse de vulnérabilités Kali Linux et protection des systèmes web.
+                            </p>
+                        </div>
+                        <a href="https://thiboost-client-registre-plateforme-de-produits-digitaux-propul.ai.studio" target="_blank" class="w-full py-3 rounded-xl bg-white/5 hover:bg-emerald-600 text-white font-semibold text-sm text-center border border-white/10 hover:border-emerald-500 transition-all flex items-center justify-center gap-2">
+                            <span>Accéder au programme</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 3. Montage Vidéo & Motion Design -->
+                <div data-category="media" class="product-card glass-card rounded-3xl overflow-hidden flex flex-col reveal" style="transition-delay: 200ms;">
+                    <div class="relative h-48 overflow-hidden bg-slate-900 group">
+                        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=80" 
+                             onerror="this.src='https://placehold.co/800x450/0F1326/EC4899?text=Montage+Video+Pro'"
+                             alt="Formation Montage Vidéo" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#0F1326] via-transparent to-transparent"></div>
+                        <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-pink-600/90 backdrop-blur-md text-white text-xs font-bold">
+                            <i class="fa-solid fa-film mr-1"></i> Montage Vidéo
+                        </span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-display font-bold text-xl text-white mb-2">Montage Vidéo & Effets Visuels</h3>
+                            <p class="text-sm text-slate-400 mb-5 leading-relaxed">
+                                Premiere Pro, After Effects, CapCut Pro, étalonnage cinéma et création de contenus viraux haute qualité.
+                            </p>
+                        </div>
+                        <a href="https://thiboost-client-registre-plateforme-de-produits-digitaux-propul.ai.studio" target="_blank" class="w-full py-3 rounded-xl bg-white/5 hover:bg-pink-600 text-white font-semibold text-sm text-center border border-white/10 hover:border-pink-500 transition-all flex items-center justify-center gap-2">
+                            <span>Accéder au programme</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 4. Design Graphique & UI/UX -->
+                <div data-category="media" class="product-card glass-card rounded-3xl overflow-hidden flex flex-col reveal">
+                    <div class="relative h-48 overflow-hidden bg-slate-900 group">
+                        <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=800&q=80" 
+                             onerror="this.src='https://placehold.co/800x450/0F1326/A855F7?text=Design+Graphique'"
+                             alt="Design Graphique" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#0F1326] via-transparent to-transparent"></div>
+                        <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-purple-600/90 backdrop-blur-md text-white text-xs font-bold">
+                            <i class="fa-solid fa-pen-nib mr-1"></i> Design & UI/UX
+                        </span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-display font-bold text-xl text-white mb-2">Infographie & Maquettes UI/UX</h3>
+                            <p class="text-sm text-slate-400 mb-5 leading-relaxed">
+                                Photoshop, Illustrator, Figma : créez des identités visuelles percutantes, affiches et interfaces modernes.
+                            </p>
+                        </div>
+                        <a href="https://thiboost-client-registre-plateforme-de-produits-digitaux-propul.ai.studio" target="_blank" class="w-full py-3 rounded-xl bg-white/5 hover:bg-purple-600 text-white font-semibold text-sm text-center border border-white/10 hover:border-purple-500 transition-all flex items-center justify-center gap-2">
+                            <span>Accéder au programme</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 5. Intelligence Artificielle & Automatisation -->
+                <div data-category="outils" class="product-card glass-card rounded-3xl overflow-hidden flex flex-col reveal" style="transition-delay: 100ms;">
+                    <div class="relative h-48 overflow-hidden bg-slate-900 group">
+                        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&q=80" 
+                             onerror="this.src='https://placehold.co/800x450/0F1326/06B6D4?text=IA+%26+Automatisation'"
+                             alt="Intelligence Artificielle" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#0F1326] via-transparent to-transparent"></div>
+                        <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-cyan-600/90 backdrop-blur-md text-white text-xs font-bold">
+                            <i class="fa-solid fa-robot mr-1"></i> IA & Prompts
+                        </span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-display font-bold text-xl text-white mb-2">Maîtrise de l'IA & Automatisation</h3>
+                            <p class="text-sm text-slate-400 mb-5 leading-relaxed">
+                                Prompt engineering avancé, génération de visuels, automatisation de tâches et productivité assistée par IA.
+                            </p>
+                        </div>
+                        <a href="https://thiboost-client-registre-plateforme-de-produits-digitaux-propul.ai.studio" target="_blank" class="w-full py-3 rounded-xl bg-white/5 hover:bg-cyan-600 text-white font-semibold text-sm text-center border border-white/10 hover:border-cyan-500 transition-all flex items-center justify-center gap-2">
+                            <span>Accéder au programme</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 6. E-books, Scripts & Licences -->
+                <div data-category="outils" class="product-card glass-card rounded-3xl overflow-hidden flex flex-col reveal" style="transition-delay: 200ms;">
+                    <div class="relative h-48 overflow-hidden bg-slate-900 group">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" 
+                             onerror="this.src='https://placehold.co/800x450/0F1326/F59E0B?text=Packs+%26+Ressources'"
+                             alt="Packs et Ressources Digitales" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#0F1326] via-transparent to-transparent"></div>
+                        <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-amber-600/90 backdrop-blur-md text-white text-xs font-bold">
+                            <i class="fa-solid fa-box-open mr-1"></i> Packs & Outils
+                        </span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-display font-bold text-xl text-white mb-2">E-books, Templates & Licences</h3>
+                            <p class="text-sm text-slate-400 mb-5 leading-relaxed">
+                                Guides pratiques, codes sources prêts à déployer, packs graphiques et outils numériques livrés instantanément.
+                            </p>
+                        </div>
+                        <a href="https://thiboost-client-registre-plateforme-de-produits-digitaux-propul.ai.studio" target="_blank" class="w-full py-3 rounded-xl bg-white/5 hover:bg-amber-600 text-white font-semibold text-sm text-center border border-white/10 hover:border-amber-500 transition-all flex items-center justify-center gap-2">
+                            <span>Explorer le catalogue</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- GALERIE D'APERÇUS : SLIDE 1 À SLIDE 5      -->
+    <!-- ========================================== -->
+    <section id="apercu" class="relative z-10 py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <span class="text-pink-400 font-semibold text-sm tracking-wider uppercase">Galerie de l'Application</span>
+                <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mt-2 mb-4">
+                    Explorez l'interface ThiBoost NP
+                </h2>
+                <p class="text-slate-400">
+                    Une expérience fluide pensée pour commander et gérer vos produits digitaux en quelques secondes.
+                </p>
+            </div>
+
+            <!-- Grille de 5 emplacements pour slide1.png à slide5.png -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+                
+                <!-- Slide 1 -->
+                <div class="glass-card rounded-3xl p-3 reveal">
+                    <div class="rounded-2xl overflow-hidden aspect-[9/16] bg-slate-900 mb-3 relative group">
+                        <img src="slide1.png" 
+                             onerror="this.src='https://placehold.co/540x960/0F1326/38BDF8?text=slide1.png'"
+                             alt="Slide 1 - Accueil ThiBoost NP" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <h4 class="font-display font-bold text-sm text-white px-1">1. Accueil & Nouveautés</h4>
+                    <p class="text-xs text-slate-400 px-1 pb-1">Découvrez les offres phares du moment.</p>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="glass-card rounded-3xl p-3 reveal" style="transition-delay: 100ms;">
+                    <div class="rounded-2xl overflow-hidden aspect-[9/16] bg-slate-900 mb-3 relative group">
+                        <img src="slide2.png" 
+                             onerror="this.src='https://placehold.co/540x960/0F1326/818CF8?text=slide2.png'"
+                             alt="Slide 2 - Catalogue Digital" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <h4 class="font-display font-bold text-sm text-white px-1">2. Catalogue Digital</h4>
+                    <p class="text-xs text-slate-400 px-1 pb-1">Parcourez toutes les catégories facilement.</p>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="glass-card rounded-3xl p-3 reveal" style="transition-delay: 200ms;">
+                    <div class="rounded-2xl overflow-hidden aspect-[9/16] bg-slate-900 mb-3 relative group">
+                        <img src="slide3.png" 
+                             onerror="this.src='https://placehold.co/540x960/0F1326/F472B6?text=slide3.png'"
+                             alt="Slide 3 - Commande Rapide" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <h4 class="font-display font-bold text-sm text-white px-1">3. Commande Express</h4>
+                    <p class="text-xs text-slate-400 px-1 pb-1">Processus d'acquisition simple et rapide.</p>
+                </div>
+
+                <!-- Slide 4 -->
+                <div class="glass-card rounded-3xl p-3 reveal" style="transition-delay: 300ms;">
+                    <div class="rounded-2xl overflow-hidden aspect-[9/16] bg-slate-900 mb-3 relative group">
+                        <img src="slide4.png" 
+                             onerror="this.src='https://placehold.co/540x960/0F1326/34D399?text=slide4.png'"
+                             alt="Slide 4 - Registre Client" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <h4 class="font-display font-bold text-sm text-white px-1">4. Registre Client</h4>
+                    <p class="text-xs text-slate-400 px-1 pb-1">Suivez vos achats et licences en direct.</p>
+                </div>
+
+                <!-- Slide 5 -->
+                <div class="glass-card rounded-3xl p-3 reveal" style="transition-delay: 400ms;">
+                    <div class="rounded-2xl overflow-hidden aspect-[9/16] bg-slate-900 mb-3 relative group">
+                        <img src="slide5.png" 
+                             onerror="this.src='https://placehold.co/540x960/0F1326/FBBF24?text=slide5.png'"
+                             alt="Slide 5 - Espace Personnel" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <h4 class="font-display font-bold text-sm text-white px-1">5. Espace Personnel</h4>
+                    <p class="text-xs text-slate-400 px-1 pb-1">Gérez votre profil et vos notifications.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- SECTION TÉLÉCHARGEMENT & INSTALLATION      -->
+    <!-- ========================================== -->
+    <section id="installation" class="relative z-10 py-20 bg-slate-950/50 border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <span class="text-cyan-400 font-semibold text-sm tracking-wider uppercase">Mobile & Web</span>
+                <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mt-2 mb-4">
+                    Installez ThiBoost NP sur votre téléphone
+                </h2>
+                <p class="text-slate-400">
+                    Profitez d'un accès instantané à la plateforme depuis votre écran d'accueil.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                
+                <!-- CARTE ANDROID (thiboost.apk) -->
+                <div id="card-android" class="glass-card rounded-3xl p-8 relative overflow-hidden reveal">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-emerald-500/10 rounded-bl-full pointer-events-none"></div>
+                    
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-14 h-14 rounded-2xl bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400 text-3xl">
+                            <i class="fa-brands fa-android"></i>
+                        </div>
+                        <span class="px-3 py-1 rounded-full bg-white/5 text-slate-300 text-xs font-semibold border border-white/10">
+                            Android
+                        </span>
+                    </div>
+
+                    <h3 class="font-display font-bold text-2xl text-white mb-2">Application Android</h3>
+                    <p class="text-slate-400 text-sm mb-6 leading-relaxed">
+                        Téléchargez le package officiel <strong class="text-slate-200">thiboost.apk</strong> pour accéder rapidement à tous vos produits digitaux sur smartphone Android.
+                    </p>
+
+                    <ul class="space-y-3 text-sm text-slate-300 mb-8">
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-circle-check text-emerald-400"></i>
+                            <span>Téléchargez le fichier <strong>thiboost.apk</strong></span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-circle-check text-emerald-400"></i>
+                            <span>Ouvrez le fichier et validez l'installation</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-circle-check text-emerald-400"></i>
+                            <span>Connectez-vous à votre espace client ThiBoost NP</span>
+                        </li>
+                    </ul>
+
+                    <a href="thiboost.apk" download="thiboost.apk" onclick="showToast('Téléchargement lancé', 'Le fichier thiboost.apk est en cours de téléchargement.')" class="w-full py-4 px-6 rounded-2xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-display font-bold text-center flex items-center justify-center gap-3 transition-all shadow-lg shadow-emerald-500/20">
+                        <i class="fa-solid fa-download"></i>
+                        <span>Télécharger l'APK Android</span>
+                    </a>
+                </div>
+
+                <!-- CARTE IPHONE (iOS DIRECT INSTALL) -->
+                <div id="card-ios" class="glass-card rounded-3xl p-8 relative overflow-hidden reveal" style="transition-delay: 150ms;">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-sky-500/10 rounded-bl-full pointer-events-none"></div>
+                    
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-14 h-14 rounded-2xl bg-white/10 border border-white/20 flex items-center justify-center text-white text-3xl">
+                            <i class="fa-brands fa-apple"></i>
+                        </div>
+                        <span class="px-3 py-1 rounded-full bg-white/5 text-slate-300 text-xs font-semibold border border-white/10">
+                            iPhone / iOS
+                        </span>
+                    </div>
+
+                    <h3 class="font-display font-bold text-2xl text-white mb-2">Installation sur iPhone</h3>
+                    <p class="text-slate-400 text-sm mb-6 leading-relaxed">
+                        Installez <strong class="text-slate-200">ThiBoost NP</strong> directement sur votre écran d'accueil iOS via Safari pour une navigation plein écran fluide.
+                    </p>
+
+                    <ul class="space-y-3 text-sm text-slate-300 mb-8">
+                        <li class="flex items-center gap-3">
+                            <span class="w-5 h-5 rounded-full bg-sky-500/20 text-sky-400 text-xs flex items-center justify-center font-bold">1</span>
+                            <span>Appuyez sur <strong class="text-white">Partager</strong> <i class="fa-solid fa-arrow-up-from-bracket text-sky-400 mx-1"></i> dans Safari</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="w-5 h-5 rounded-full bg-sky-500/20 text-sky-400 text-xs flex items-center justify-center font-bold">2</span>
+                            <span>Choisissez <strong class="text-white">« Sur l'écran d'accueil »</strong> <i class="fa-regular fa-square-plus text-sky-400 mx-1"></i></span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="w-5 h-5 rounded-full bg-sky-500/20 text-sky-400 text-xs flex items-center justify-center font-bold">3</span>
+                            <span>Appuyez sur <strong class="text-white">Ajouter</strong> en haut à droite</span>
+                        </li>
+                    </ul>
+
+                    <button onclick="openIosModal()" class="w-full py-4 px-6 rounded-2xl bg-white hover:bg-slate-100 text-slate-950 font-display font-bold text-center flex items-center justify-center gap-3 transition-all shadow-lg cursor-pointer">
+                        <i class="fa-brands fa-apple text-xl"></i>
+                        <span>Installer sur iPhone</span>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- FOOTER                                     -->
+    <!-- ========================================== -->
+    <footer class="relative z-10 py-12 border-t border-white/10 text-center sm:text-left">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+            <div class="flex items-center gap-3">
+                <span class="font-display font-extrabold text-xl text-white">ThiBoost <span class="text-gradient">NP</span></span>
+                <span class="text-slate-500 text-sm">— Plateforme de Produits Digitaux</span>
+            </div>
+            <div class="flex items-center gap-6 text-sm text-slate-400">
+                <a href="thiboost.apk" download="thiboost.apk" class="hover:text-white transition-colors">APK Android</a>
+                <button onclick="openIosModal()" class="hover:text-white transition-colors cursor-pointer">iPhone iOS</button>
+                <a href="https://thiboost-client-registre-plateforme-de-produits-digitaux-propul.ai.studio" target="_blank" class="text-indigo-400 hover:text-indigo-300 font-semibold">Ouvrir la plateforme</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========================================== -->
+    <!-- MODALE INTERACTIVE D'INSTALLATION IPHONE   -->
+    <!-- ========================================== -->
+    <div id="ios-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-md transition-opacity">
+        <div class="bg-brand-card border border-white/15 rounded-3xl max-w-md w-full p-6 sm:p-8 relative shadow-2xl transform transition-all">
+            <button onclick="closeIosModal()" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-slate-300 cursor-pointer">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="w-14 h-14 rounded-2xl bg-gradient-to-tr from-indigo-500 to-pink-500 flex items-center justify-center text-white text-2xl mb-5 shadow-lg">
+                <i class="fa-brands fa-apple"></i>
+            </div>
+
+            <h3 class="font-display font-bold text-2xl text-white mb-2">Installer sur votre iPhone</h3>
+            <p class="text-slate-400 text-sm mb-6">
+                Suivez ces 3 étapes simples dans <strong class="text-white">Safari</strong> pour ajouter ThiBoost NP à votre écran d'accueil :
+            </p>
+
+            <div class="space-y-4 mb-6">
+                <div class="flex items-start gap-4 p-3.5 rounded-2xl bg-white/5 border border-white/10">
+                    <div class="w-8 h-8 rounded-xl bg-sky-500/20 text-sky-400 flex items-center justify-center shrink-0 mt-0.5">
+                        <i class="fa-solid fa-arrow-up-from-bracket"></i>
+                    </div>
+                    <div>
+                        <p class="text-sm font-semibold text-white">1. Ouvrez le menu Partager</p>
+                        <p class="text-xs text-slate-400 mt-0.5">Appuyez sur l'icône de partage en bas de votre navigateur Safari.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start gap-4 p-3.5 rounded-2xl bg-white/5 border border-white/10">
+                    <div class="w-8 h-8 rounded-xl bg-indigo-500/20 text-indigo-400 flex items-center justify-center shrink-0 mt-0.5">
+                        <i class="fa-regular fa-square-plus"></i>
+                    </div>
+                    <div>
+                        <p class="text-sm font-semibold text-white">2. Sur l'écran d'accueil</p>
+                        <p class="text-xs text-slate-400 mt-0.5">Faites défiler vers le bas et choisissez « Sur l'écran d'accueil ».</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start gap-4 p-3.5 rounded-2xl bg-white/5 border border-white/10">
+                    <div class="w-8 h-8 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
+                        <i class="fa-solid fa-check"></i>
+                    </div>
+                    <div>
+                        <p class="text-sm font-semibold text-white">3. Validez l'installation</p>
+                        <p class="text-xs text-slate-400 mt-0.5">Appuyez sur « Ajouter ». L'icône ThiBoost NP apparaîtra immédiatement !</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-col gap-3">
+                <a href="https://thiboost-client-registre-plateforme-de-produits-digitaux-propul.ai.studio" target="_blank" class="w-full py-3.5 rounded-xl btn-gradient text-white font-display font-bold text-center text-sm shadow-lg">
+                    Ouvrir l'application maintenant
+                </a>
+                <button onclick="closeIosModal()" class="w-full py-3 rounded-xl bg-white/5 hover:bg-white/10 text-slate-300 text-sm font-medium cursor-pointer">
+                    Fermer
+                </button>
+            </div>
+        </div>
     </div>
-  </div>
-</section>
 
-<main class="main">
-  <div class="section">
-    <div class="recharge"><b data-i18n="rechargeTitle">🎁 Pour les membres</b><span data-i18n="rechargeSub">Recharge ton compte facilement</span><div class="prix" data-i18n="rechargePrice">À partir de 200 FCFA</div><span>MTN MoMo • Orange Money</span></div>
-    <div class="secure"><span class="s-ico">🛡️</span><div><b data-i18n="secureTitle">🔒 100% Sécurisé & Fiable</b><span data-i18n="secureText">MTN MoMo & Orange Money vérifiés. Ton argent est en sécurité. Remboursement garanti si problème.</span></div></div>
-  </div>
-  <div class="section">
-    <h2 data-i18n="galleryTitle">📸 Nos Réalisations & Offres</h2>
-    <div class="carousel-wrap"><div class="carousel-track">
-      <img src="slide1.jpg" alt="Thiboost 1" onerror="this.style.display='none';">
-      <div class="slide-text"><b data-i18n="slide1Title">💳 Recharge 200 FCFA</b><span>MTN MoMo • Orange Money<br>Nkolbisson Yaoundé</span></div>
-      <img src="slide2.jpg" alt="Thiboost 2" onerror="this.style.display='none';">
-      <div class="slide-text" style="background: linear-gradient(135deg, #F59E0B, #EF4444);"><b data-i18n="slide2Title">🚀 Boost TikTok & FB</b><span data-i18n="slide2Sub">Abonnés • Likes • Vues</span></div>
-      <img src="slide3.jpg" alt="Thiboost 3" onerror="this.style.display='none';">
-      <div class="slide-text" style="background: linear-gradient(135deg, #16A34A, #059669);"><b data-i18n="slide3Title">🎓 Formations</b><span data-i18n="slide3Sub">Business en ligne<br>Yaoundé - Cameroun</span></div>
-      <img src="slide4.jpg" alt="Thiboost 4" onerror="this.style.display='none';">
-      <img src="slide1.jpg" alt="" onerror="this.style.display='none';">
-      <div class="slide-text"><b data-i18n="slide1Title2">💳 Recharge 200 FCFA</b><span>MTN MoMo • Orange Money<br>Nkolbisson Yaoundé</span></div>
-      <img src="slide2.jpg" alt="" onerror="this.style.display='none';">
-      <div class="slide-text" style="background: linear-gradient(135deg, #F59E0B, #EF4444);"><b data-i18n="slide2Title2">🚀 Boost TikTok & FB</b><span data-i18n="slide2Sub2">Abonnés • Likes • Vues</span></div>
-      <img src="slide3.jpg" alt="" onerror="this.style.display='none';">
-      <div class="slide-text" style="background: linear-gradient(135deg, #16A34A, #059669);"><b data-i18n="slide3Title2">🎓 Formations</b><span data-i18n="slide3Sub2">Business en ligne<br>Yaoundé - Cameroun</span></div>
-      <img src="slide4.jpg" alt="" onerror="this.style.display='none';">
-    </div></div>
-    <div class="carousel-hint" data-i18n="carouselHint">👈 Fais défiler • Touche pour mettre en pause</div>
-  </div>
-  <div class="section" id="services">
-    <h2 data-i18n="servicesTitle">✨ Nos Services Disponibles</h2>
-    <div class="services-grid">
-      <div class="service"><span class="s-icon">💳</span><b data-i18n="s1Title">Recharge de Compte</b><span data-i18n="s1Sub">À partir de 200 FCFA<br>MTN • Orange</span></div>
-      <div class="service"><span class="s-icon">🛒</span><b data-i18n="s2Title">Produits Digitaux</b><span data-i18n="s2Sub">Comptes, abonnements<br>& outils en ligne</span></div>
-      <div class="service"><span class="s-icon">🚀</span><b data-i18n="s3Title">Boost Réseaux Sociaux</b><span data-i18n="s3Sub">Abonnés, likes<br>vues & partages</span></div>
-      <div class="service"><span class="s-icon">🎓</span><b data-i18n="s4Title">Formations</b><span data-i18n="s4Sub">Business en ligne<br>& marketing digital</span></div>
-      <div class="service"><span class="s-icon">💻</span><b data-i18n="s5Title">Création de Sites</b><span data-i18n="s5Sub">Site vitrine, boutique<br>& app mobile</span></div>
-      <div class="service"><span class="s-icon">🎨</span><b data-i18n="s6Title">Design & Logo</b><span data-i18n="s6Sub">Logo, flyer, affiche<br>professionnelle</span></div>
+    <!-- ========================================== -->
+    <!-- NOTIFICATION TOAST                         -->
+    <!-- ========================================== -->
+    <div id="toast-notification" class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="bg-slate-900 border border-indigo-500/40 text-white px-5 py-4 rounded-2xl shadow-2xl flex items-center gap-3.5">
+            <div class="w-9 h-9 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <div>
+                <p id="toast-title" class="text-sm font-bold">Action en cours</p>
+                <p id="toast-message" class="text-xs text-slate-400">Préparation de ThiBoost NP...</p>
+            </div>
+        </div>
     </div>
-  </div>
-  <div class="section" id="avis">
-    <h2 data-i18n="avisTitle">💬 Ce que disent nos clients</h2>
-    <div class="avis-grid">
-      <div class="avis-card"><div class="avis-avatar">K</div><div><b>Kevin M. • Nkolbisson</b> <span class="a-stars">★★★★★</span> <span class="avis-verified" data-i18n="verified">✔ Achat vérifié</span><p data-i18n="avis1">« J'ai rechargé 1000 FCFA en 2 minutes, c'était rapide. Thiboost c'est du sérieux ! »</p></div></div>
-      <div class="avis-card"><div class="avis-avatar" style="background: linear-gradient(135deg, #F59E0B, #EF4444);">A</div><div><b>Aïcha B. • Yaoundé</b> <span class="a-stars">★★★★★</span> <span class="avis-verified" data-i18n="verified2">✔ Achat vérifié</span><p data-i18n="avis2">« Mon boost TikTok est arrivé en 10 min. Service client très gentil sur WhatsApp. »</p></div></div>
-      <div class="avis-card"><div class="avis-avatar" style="background: linear-gradient(135deg, #16A34A, #059669);">B</div><div><b>Bryan T. • Odza</b> <span class="a-stars">★★★★★</span> <span class="avis-verified" data-i18n="verified3">✔ Achat vérifié</span><p data-i18n="avis3">« Formation très claire, j'ai déjà commencé mon business. Merci Thiboost ! »</p></div></div>
-    </div>
-  </div>
-  <div class="grid-2">
-    <div class="section" id="localisation">
-      <h2 data-i18n="locTitle">📍 Adresse & Localisation</h2>
-      <img src="boutique.jpg" alt="Thiboost Nkolbisson Yaoundé" class="map-img" onerror="this.style.display='none';">
-      <div class="info-line"><span class="info-icon">🏢</span><div><b data-i18n="locName">Thiboost - NP ✔ Établissement Vérifié</b>Nkolbisson, Yaoundé<br>Région du Centre, Cameroun</div></div>
-      <div class="info-line"><span class="info-icon">📌</span><div><b data-i18n="locQuartier">Quartier</b>Nkolbisson - Yaoundé<br><span data-i18n="locQuartierSub">En face du carrefour principal</span></div></div>
-      <div class="info-line"><span class="info-icon">📞</span><div><b data-i18n="locPhone">Téléphone / WhatsApp</b><b style="color:#16A34A; font-size:15px;">+237 690 37 64 52</b><span data-i18n="locPhoneSub">Disponible 7j/7 • Réponse en 10 min</span></div></div>
-      <div class="info-line"><span class="info-icon">✉️</span><div><b>Email</b>contact@thiboost.online</div></div>
-      <div class="info-line"><span class="info-icon">🌐</span><div><b data-i18n="locWeb">Site Web</b>www.thiboost.online</div></div>
-      <a class="btn-map" href="https://www.google.com/maps/search/?api=1&query=Thiboost+Nkolbisson+Yaoundé+Cameroun" target="_blank" data-i18n="btnMap">🗺️ Voir sur Google Maps →</a>
-      <a class="btn-whatsapp" href="https://wa.me/237690376452?text=Bonjour%20Thiboost%2C%20je%20veux%20recharger%20mon%20compte%20!" target="_blank" data-i18n="btnWa">💬 WhatsApp : 690 37 64 52</a>
-    </div>
-    <div>
-      <div class="section" id="horaires">
-        <h2 data-i18n="hoursTitle">🕒 Nos Horaires</h2>
-        <div class="hours"><b><span class="dot-live"></span><span data-i18n="openNow">Ouvert actuellement</span></b><br><span data-i18n="hoursText">Lundi - Samedi : 08h00 - 20h00<br>Dimanche : 10h00 - 18h00<br>Service en ligne : 24h/24 - 7j/7<br>Réponse WhatsApp en moins de 10 min</span><br><br>📍 <b>Nkolbisson, Yaoundé</b><br>📞 <b>690 37 64 52</b></div>
-      </div>
-      <div class="section" style="background: linear-gradient(135deg, #4F46E5, #2563EB); color: white; border: none; text-align: center;">
-        <h2 style="color: white;" data-i18n="ctaTitle">🚀 Prêt à commencer ?</h2>
-        <p style="font-size: 13.5px; line-height: 1.6; opacity: 0.95;" data-i18n="ctaText">Recharge ton compte dès maintenant ou écris-nous sur WhatsApp pour une commande rapide.</p>
-        <a href="https://wa.me/237690376452" target="_blank" style="display: block; background: white; color: #4F46E5; text-decoration: none; padding: 14px; border-radius: 12px; font-weight: bold; margin-top: 14px; font-size: 14px;" data-i18n="ctaBtn">💬 Commander sur WhatsApp →</a>
-      </div>
-    </div>
-  </div>
-</main>
 
-<footer class="footer">
-  <b>THIBOOST - NKOLBISSON YAOUNDÉ ✔</b><br>
-  <span data-i18n="footerRights">Thiboost © 2026 - Tous droits réservés</span><br>
-  Nkolbisson • Yaoundé • Cameroun • thiboost.online<br>
-  WhatsApp : +237 690 37 64 52 • contact@thiboost.online<br>
-  <button onclick="document.getElementById('themeBtn').click()" style="margin-top: 10px; background: white; color: #0F172A; border: none; padding: 8px 14px; border-radius: 20px; font-weight: bold; cursor: pointer; font-size: 12px;" data-i18n="footerTheme">🌙 / ☀️ Changer de mode</button>
-  <button onclick="document.getElementById('langBtn').click()" style="margin-top: 10px; margin-left: 6px; background: #4F46E5; color: white; border: none; padding: 8px 14px; border-radius: 20px; font-weight: bold; cursor: pointer; font-size: 12px;" data-i18n="footerLang">🇫🇷 / 🇬🇧 Changer de langue</button>
-</footer>
+    <!-- ========================================== -->
+    <!-- SCRIPT SILENCIEUX & ANIMATIONS             -->
+    <!-- ========================================== -->
+    <script>
+        const CONFIG = {
+            androidApkUrl: "thiboost.apk",
+            webAppUrl: "https://thiboost-client-registre-plateforme-de-produits-digitaux-propul.ai.studio"
+        };
 
-<button id="themeFloat" class="theme-float" title="Mode sombre / clair">🌙</button>
+        let detectedPlatform = 'desktop';
 
-<div id="notif" class="notif">
-  <div class="notif-ico">🎉</div>
-  <div><b id="notifTitle">Emmanuel • Yaoundé vient de recharger 5000 FCFA</b><span data-i18n="notifSub">✔ Commande vérifiée • Il y a 2 min • Via MTN MoMo</span></div>
-</div>
+        // Détection silencieuse en arrière-plan (aucun message affiché à l'utilisateur)
+        function detectDeviceOS() {
+            const userAgent = navigator.userAgent || navigator.vendor || window.opera;
 
-<script>
-  // ===== DICTIONNAIRE FR / EN =====
-  const translations = {
-    fr: {
-      topSub: "Nkolbisson • Yaoundé ✔ Vérifié", navServices: "Services", navAvis: "Avis", navLoc: "Localisation", navHours: "Horaires",
-      heroPill: "🔥 N°1 DES PRODUITS DIGITAUX À YAOUNDÉ", heroTitle1: "Bienvenue sur", heroTitle2: "Recharge. Booste. Réussis.",
-      heroDesc: "Ta plateforme de produits digitaux à Nkolbisson, Yaoundé. Recharge dès 200 FCFA, Boost TikTok, Formations, Création de sites. Rapide, sécurisé, 7j/7.",
-      stars: "4.9/5 • 2 347 avis vérifiés", badgeVerified: "✅ Vérifié", badgeTop: "🏆 N°1 à Yaoundé", badgeSecure: "🔒 Paiement Sécurisé",
-      offline: "Pas de connexion internet", count1: "Clients satisfaits", count2: "Commandes livrées", count3: "Livraison rapide",
-      btnIphone: " Ouvrir Thiboost →", btnAndroid: "📥 Télécharger l'App Thiboost (APK)", btnWait: "En attente de connexion...",
-      instIphoneTitle: "Sur iPhone :", instIphoneText: "1️⃣ Clique sur « Ouvrir Thiboost »<br>2️⃣ Partager ⬆️ > Sur l'écran d'accueil > Ajouter",
-      instAndroidTitle: "Sur Android :", instAndroidText: "1️⃣ Clique sur « Télécharger l'App (APK) »<br>2️⃣ Ouvre Thiboost.apk<br>3️⃣ Installer > Autorise « Sources inconnues »",
-      free: "Gratuit", noVirus: "✔ Vérifié sans virus",
-      rechargeTitle: "🎁 Pour les membres", rechargeSub: "Recharge ton compte facilement", rechargePrice: "À partir de 200 FCFA",
-      secureTitle: "🔒 100% Sécurisé & Fiable", secureText: "MTN MoMo & Orange Money vérifiés. Ton argent est en sécurité. Remboursement garanti si problème.",
-      galleryTitle: "📸 Nos Réalisations & Offres", slide1Title: "💳 Recharge 200 FCFA", slide2Title: "🚀 Boost TikTok & FB", slide2Sub: "Abonnés • Likes • Vues", slide3Title: "🎓 Formations", slide3Sub: "Business en ligne<br>Yaoundé - Cameroun",
-      slide1Title2: "💳 Recharge 200 FCFA", slide2Title2: "🚀 Boost TikTok & FB", slide2Sub2: "Abonnés • Likes • Vues", slide3Title2: "🎓 Formations", slide3Sub2: "Business en ligne<br>Yaoundé - Cameroun",
-      carouselHint: "👈 Fais défiler • Touche pour mettre en pause",
-      servicesTitle: "✨ Nos Services Disponibles",
-      s1Title: "Recharge de Compte", s1Sub: "À partir de 200 FCFA<br>MTN • Orange",
-      s2Title: "Produits Digitaux", s2Sub: "Comptes, abonnements<br>& outils en ligne",
-      s3Title: "Boost Réseaux Sociaux", s3Sub: "Abonnés, likes<br>vues & partages",
-      s4Title: "Formations", s4Sub: "Business en ligne<br>& marketing digital",
-      s5Title: "Création de Sites", s5Sub: "Site vitrine, boutique<br>& app mobile",
-      s6Title: "Design & Logo", s6Sub: "Logo, flyer, affiche<br>professionnelle",
-      avisTitle: "💬 Ce que disent nos clients", verified: "✔ Achat vérifié", verified2: "✔ Achat vérifié", verified3: "✔ Achat vérifié",
-      avis1: "« J'ai rechargé 1000 FCFA en 2 minutes, c'était rapide. Thiboost c'est du sérieux ! »",
-      avis2: "« Mon boost TikTok est arrivé en 10 min. Service client très gentil sur WhatsApp. »",
-      avis3: "« Formation très claire, j'ai déjà commencé mon business. Merci Thiboost ! »",
-      locTitle: "📍 Adresse & Localisation", locName: "Thiboost - NP ✔ Établissement Vérifié", locQuartier: "Quartier", locQuartierSub: "En face du carrefour principal", locPhone: "Téléphone / WhatsApp", locPhoneSub: "Disponible 7j/7 • Réponse en 10 min", locWeb: "Site Web",
-      btnMap: "🗺️ Voir sur Google Maps →", btnWa: "💬 WhatsApp : 690 37 64 52",
-      hoursTitle: "🕒 Nos Horaires", openNow: "Ouvert actuellement", hoursText: "Lundi - Samedi : 08h00 - 20h00<br>Dimanche : 10h00 - 18h00<br>Service en ligne : 24h/24 - 7j/7<br>Réponse WhatsApp en moins de 10 min",
-      ctaTitle: "🚀 Prêt à commencer ?", ctaText: "Recharge ton compte dès maintenant ou écris-nous sur WhatsApp pour une commande rapide.", ctaBtn: "💬 Commander sur WhatsApp →",
-      footerRights: "Thiboost © 2026 - Tous droits réservés", footerTheme: "🌙 / ☀️ Changer de mode", footerLang: "🇫🇷 / 🇬🇧 Changer de langue", notifSub: "✔ Commande vérifiée • Il y a 2 min • Via MTN MoMo"
-    },
-    en: {
-      topSub: "Nkolbisson • Yaoundé ✔ Verified", navServices: "Services", navAvis: "Reviews", navLoc: "Location", navHours: "Hours",
-      heroPill: "🔥 N°1 DIGITAL PRODUCTS IN YAOUNDÉ", heroTitle1: "Welcome to", heroTitle2: "Top Up. Boost. Succeed.",
-      heroDesc: "Your digital products platform in Nkolbisson, Yaoundé. Top up from 200 FCFA, TikTok Boost, Trainings, Website Creation. Fast, secure, 7 days a week.",
-      stars: "4.9/5 • 2,347 verified reviews", badgeVerified: "✅ Verified", badgeTop: "🏆 N°1 in Yaoundé", badgeSecure: "🔒 Secure Payment",
-      offline: "No internet connection", count1: "Happy clients", count2: "Orders delivered", count3: "Fast delivery",
-      btnIphone: " Open Thiboost →", btnAndroid: "📥 Download Thiboost App (APK)", btnWait: "Waiting for connection...",
-      instIphoneTitle: "On iPhone:", instIphoneText: "1️⃣ Click on « Open Thiboost »<br>2️⃣ Share ⬆️ > Add to Home Screen",
-      instAndroidTitle: "On Android:", instAndroidText: "1️⃣ Click on « Download App (APK) »<br>2️⃣ Open Thiboost.apk<br>3️⃣ Install > Allow « Unknown sources »",
-      free: "Free", noVirus: "✔ Verified virus-free",
-      rechargeTitle: "🎁 For members", rechargeSub: "Top up your account easily", rechargePrice: "From 200 FCFA",
-      secureTitle: "🔒 100% Secure & Reliable", secureText: "Verified MTN MoMo & Orange Money. Your money is safe. Refund guaranteed if problem.",
-      galleryTitle: "📸 Our Work & Offers", slide1Title: "💳 Top Up 200 FCFA", slide2Title: "🚀 TikTok & FB Boost", slide2Sub: "Followers • Likes • Views", slide3Title: "🎓 Trainings", slide3Sub: "Online business<br>Yaoundé - Cameroon",
-      slide1Title2: "💳 Top Up 200 FCFA", slide2Title2: "🚀 TikTok & FB Boost", slide2Sub2: "Followers • Likes • Views", slide3Title2: "🎓 Trainings", slide3Sub2: "Online business<br>Yaoundé - Cameroon",
-      carouselHint: "👈 Scroll • Tap to pause",
-      servicesTitle: "✨ Our Available Services",
-      s1Title: "Account Top Up", s1Sub: "From 200 FCFA<br>MTN • Orange",
-      s2Title: "Digital Products", s2Sub: "Accounts, subscriptions<br>& online tools",
-      s3Title: "Social Media Boost", s3Sub: "Followers, likes<br>views & shares",
-      s4Title: "Trainings", s4Sub: "Online business<br>& digital marketing",
-      s5Title: "Website Creation", s5Sub: "Showcase site, shop<br>& mobile app",
-      s6Title: "Design & Logo", s6Sub: "Logo, flyer, poster<br>professional",
-      avisTitle: "💬 What our clients say", verified: "✔ Verified purchase", verified2: "✔ Verified purchase", verified3: "✔ Verified purchase",
-      avis1: "« I topped up 1000 FCFA in 2 minutes, it was fast. Thiboost is serious! »",
-      avis2: "« My TikTok boost arrived in 10 min. Very kind customer service on WhatsApp. »",
-      avis3: "« Very clear training, I already started my business. Thank you Thiboost! »",
-      locTitle: "📍 Address & Location", locName: "Thiboost - NP ✔ Verified Business", locQuartier: "Area", locQuartierSub: "Opposite the main crossroads", locPhone: "Phone / WhatsApp", locPhoneSub: "Available 7/7 • Reply in 10 min", locWeb: "Website",
-      btnMap: "🗺️ View on Google Maps →", btnWa: "💬 WhatsApp: 690 37 64 52",
-      hoursTitle: "🕒 Our Hours", openNow: "Open now", hoursText: "Monday - Saturday: 08:00 - 20:00<br>Sunday: 10:00 - 18:00<br>Online service: 24/7<br>WhatsApp reply in less than 10 min",
-      ctaTitle: "🚀 Ready to start?", ctaText: "Top up your account now or write to us on WhatsApp for a fast order.", ctaBtn: "💬 Order on WhatsApp →",
-      footerRights: "Thiboost © 2026 - All rights reserved", footerTheme: "🌙 / ☀️ Change mode", footerLang: "🇫🇷 / 🇬🇧 Change language", notifSub: "✔ Verified order • 2 min ago • Via MTN MoMo"
-    }
-  };
+            if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
+                return 'ios';
+            }
+            if (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1) {
+                return 'ios';
+            }
+            if (/android/i.test(userAgent)) {
+                return 'android';
+            }
+            return 'desktop';
+        }
 
-  // ===== LANGUE FR / EN =====
-  const langBtn = document.getElementById('langBtn');
-  const langFR = document.getElementById('langFR');
-  const langEN = document.getElementById('langEN');
-  let currentLang = 'fr';
-  function applyLang(lang) {
-    currentLang = lang;
-    document.documentElement.lang = lang;
-    const dict = translations[lang];
-    document.querySelectorAll('[data-i18n]').forEach(el => {
-      const key = el.getAttribute('data-i18n');
-      if (dict[key]) el.innerHTML = dict[key];
-    });
-    langFR.classList.toggle('active', lang === 'fr');
-    langEN.classList.toggle('active', lang === 'en');
-    try { localStorage.setItem('thiboost-lang', lang); } catch(e) {}
-  }
-  function toggleLang() { applyLang(currentLang === 'fr' ? 'en' : 'fr'); }
-  langBtn.addEventListener('click', toggleLang);
-  let savedLang = null;
-  try { savedLang = localStorage.getItem('thiboost-lang'); } catch(e) {}
-  if (savedLang && translations[savedLang]) { applyLang(savedLang); }
-  else if (navigator.language && navigator.language.startsWith('en')) { applyLang('en'); }
-  else { applyLang('fr'); }
+        // Adaptation discrète des boutons principaux selon le système
+        function configureSilentButtons(platform) {
+            detectedPlatform = platform;
 
-  // ===== MODE SOMBRE / CLAIR =====
-  const html = document.documentElement;
-  const themeBtn = document.getElementById('themeBtn');
-  const themeFloat = document.getElementById('themeFloat');
-  function applyTheme(theme) {
-    html.setAttribute('data-theme', theme);
-    let icon = theme === 'dark' ? '☀️' : '🌙';
-    themeBtn.textContent = icon;
-    themeFloat.textContent = icon;
-    try { localStorage.setItem('thiboost-theme', theme); } catch(e) {}
-  }
-  function toggleTheme() { let current = html.getAttribute('data-theme') || 'light'; applyTheme(current === 'dark' ? 'light' : 'dark'); }
-  themeBtn.addEventListener('click', toggleTheme);
-  themeFloat.addEventListener('click', toggleTheme);
-  let savedTheme = null;
-  try { savedTheme = localStorage.getItem('thiboost-theme'); } catch(e) {}
-  if (savedTheme) { applyTheme(savedTheme); }
-  else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) { applyTheme('dark'); }
-  else { applyTheme('light'); }
+            const primaryBtnLabel = document.getElementById('primary-btn-label');
+            const primaryBtnIcon = document.getElementById('primary-btn-icon');
+            const navOsText = document.getElementById('nav-os-text');
+            const navOsIcon = document.getElementById('nav-os-icon');
 
-  const lienApp = "https://thiboost-client-registre-plateforme-de-produits-digitaux-propul.ai.studio/";
-  const status = document.getElementById('status');
-  const btnIphone = document.getElementById('btnIphone');
-  const btnAndroid = document.getElementById('btnAndroid');
-  const btnWait = document.getElementById('btnWait');
-  const instIphone = document.getElementById('instIphone');
-  const instAndroid = document.getElementById('instAndroid');
-  const apkInfo = document.getElementById('apkInfo');
-  const badge = document.getElementById('badgeDevice');
-  const isIphone = /iPhone|iPad|iPod/i.test(navigator.userAgent);
-  const isAndroid = /Android/i.test(navigator.userAgent);
-  function afficherBoutons() {
-    btnIphone.style.display = 'none'; btnAndroid.style.display = 'none'; btnWait.style.display = 'none'; instIphone.style.display = 'none'; instAndroid.style.display = 'none'; apkInfo.style.display = 'none';
-    if (!navigator.onLine) { status.textContent = "● " + (translations[currentLang].offline || "Pas de connexion"); status.className = "status offline"; btnWait.style.display = 'block'; return; }
-    status.textContent = "● " + (currentLang === 'en' ? "Connection restored" : "Connexion rétablie"); status.className = "status online";
-    if (isIphone) { badge.textContent = "🍎 VERSION IPHONE"; btnIphone.style.display = 'block'; instIphone.style.display = 'block'; }
-    else if (isAndroid) { badge.textContent = "🤖 VERSION ANDROID • APK"; btnAndroid.style.display = 'block'; instAndroid.style.display = 'block'; apkInfo.style.display = 'block'; }
-    else { badge.textContent = "THIBOOST • NKOLBISSON YAOUNDÉ"; btnIphone.style.display = 'block'; btnAndroid.style.display = 'block'; instIphone.style.display = 'block'; instAndroid.style.display = 'block'; apkInfo.style.display = 'block'; }
-  }
-  window.addEventListener('online', afficherBoutons); window.addEventListener('offline', afficherBoutons); afficherBoutons();
-  btnIphone.addEventListener('click', function() { if (navigator.onLine) { window.location.href = lienApp; } });
-  btnAndroid.addEventListener('click', function() { btnAndroid.textContent = currentLang === 'en' ? "⏳ Downloading Thiboost.apk..." : "⏳ Téléchargement de Thiboost.apk..."; setTimeout(() => { applyLang(currentLang); }, 4000); });
-  function animateCounter(id, target, duration) { let start = 0; let step = target / (duration / 20); let el = document.getElementById(id); let timer = setInterval(() => { start += step; if (start >= target) { el.textContent = target.toLocaleString('fr-FR'); clearInterval(timer); } else { el.textContent = Math.floor(start).toLocaleString('fr-FR'); } }, 20); }
-  animateCounter('c1', 2347, 1500); animateCounter('c2', 5812, 1800); animateCounter('c3', 10, 1000);
-  const prenoms = ["Emmanuel • Yaoundé", "Sarah • Odza", "Junior • Nkolbisson", "Mélanie • Mvog-Mbi", "Yannick • Biyem-Assi", "Grace • Nkolbisson", "Dorian • Essos"];
-  const actionsFR = ["vient de recharger 5000 FCFA", "vient de commander un Boost TikTok", "vient de recharger 2000 FCFA", "vient de s'inscrire à la Formation", "vient de commander un Logo", "vient de recharger 10000 FCFA"];
-  const actionsEN = ["just topped up 5000 FCFA", "just ordered a TikTok Boost", "just topped up 2000 FCFA", "just joined the Training", "just ordered a Logo", "just topped up 10000 FCFA"];
-  const notif = document.getElementById('notif'); const notifTitle = document.getElementById('notifTitle');
-  function showNotif() { let p = prenoms[Math.floor(Math.random() * prenoms.length)]; let acts = currentLang === 'en' ? actionsEN : actionsFR; let a = acts[Math.floor(Math.random() * acts.length)]; notifTitle.textContent = p + " " + a; notif.style.display = 'flex'; notif.style.animation = 'none'; void notif.offsetWidth; notif.style.animation = 'slideNotif 5s ease forwards'; setTimeout(() => { notif.style.display = 'none'; }, 5000); }
-  setTimeout(showNotif, 3000); setInterval(showNotif, 12000);
-  if ('serviceWorker' in navigator) { navigator.serviceWorker.register('sw.js'); }
-</script>
+            if (platform === 'android') {
+                primaryBtnIcon.className = 'fa-brands fa-android text-2xl';
+                primaryBtnLabel.textContent = "Télécharger l'application";
+                navOsIcon.innerHTML = '<i class="fa-solid fa-download text-emerald-400"></i>';
+                navOsText.textContent = "Télécharger";
+            } else if (platform === 'ios') {
+                primaryBtnIcon.className = 'fa-brands fa-apple text-2xl';
+                primaryBtnLabel.textContent = "Installer l'application";
+                navOsIcon.innerHTML = '<i class="fa-solid fa-plus text-sky-400"></i>';
+                navOsText.textContent = "Installer";
+            } else {
+                primaryBtnIcon.className = 'fa-solid fa-arrow-up-right-from-square text-xl';
+                primaryBtnLabel.textContent = "Accéder à l'application";
+                navOsIcon.innerHTML = '<i class="fa-solid fa-rocket text-cyan-400"></i>';
+                navOsText.textContent = "Ouvrir l'App";
+            }
+        }
+
+        // Exécution transparente au clic
+        function triggerSmartAction() {
+            if (detectedPlatform === 'android') {
+                showToast('Téléchargement démarré', 'Le fichier thiboost.apk est en cours de téléchargement.');
+                const link = document.createElement('a');
+                link.href = CONFIG.androidApkUrl;
+                link.download = 'thiboost.apk';
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+            } else if (detectedPlatform === 'ios') {
+                openIosModal();
+            } else {
+                window.open(CONFIG.webAppUrl, '_blank');
+            }
+        }
+
+        function openIosModal() {
+            const modal = document.getElementById('ios-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeIosModal() {
+            const modal = document.getElementById('ios-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function showToast(title, message) {
+            const toast = document.getElementById('toast-notification');
+            document.getElementById('toast-title').textContent = title;
+            document.getElementById('toast-message').textContent = message;
+
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            setTimeout(() => {
+                toast.classList.add('translate-y-24', 'opacity-0');
+            }, 4500);
+        }
+
+        // Diaporama automatique subtil dans le téléphone de présentation (slide1 à slide5)
+        function startHeroSlideshow() {
+            const slides = ['slide1.png', 'slide2.png', 'slide3.png', 'slide4.png', 'slide5.png'];
+            let currentIndex = 0;
+            const heroImg = document.getElementById('hero-phone-img');
+
+            setInterval(() => {
+                currentIndex = (currentIndex + 1) % slides.length;
+                heroImg.style.opacity = '0.4';
+                setTimeout(() => {
+                    heroImg.src = slides[currentIndex];
+                    heroImg.onerror = function() {
+                        this.src = `https://placehold.co/600x1200/0F1326/6366F1?text=${slides[currentIndex]}`;
+                    };
+                    heroImg.style.opacity = '1';
+                }, 250);
+            }, 4000);
+        }
+
+        function initScrollAnimations() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+        }
+
+        // Filtrage des formations et produits digitaux
+        function filterProducts(category, btnElement) {
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('bg-indigo-600', 'text-white', 'shadow-lg', 'shadow-indigo-500/30');
+                btn.classList.add('bg-white/5', 'text-slate-300', 'border', 'border-white/10');
+            });
+            btnElement.classList.remove('bg-white/5', 'text-slate-300', 'border', 'border-white/10');
+            btnElement.classList.add('bg-indigo-600', 'text-white', 'shadow-lg', 'shadow-indigo-500/30');
+
+            document.querySelectorAll('.product-card').forEach(card => {
+                if (category === 'all' || card.dataset.category === category) {
+                    card.style.display = 'flex';
+                    setTimeout(() => card.classList.add('active'), 50);
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        // Effet spécial : réseau de particules connectées en arrière-plan
+        function initBackgroundParticles() {
+            const canvas = document.getElementById('bg-particles');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+            let width, height, particles;
+
+            function resize() {
+                width = canvas.width = window.innerWidth;
+                height = canvas.height = window.innerHeight;
+            }
+
+            function createParticles() {
+                const count = Math.min(Math.floor((width * height) / 18000), 65);
+                particles = Array.from({ length: count }, () => ({
+                    x: Math.random() * width,
+                    y: Math.random() * height,
+                    vx: (Math.random() - 0.5) * 0.45,
+                    vy: (Math.random() - 0.5) * 0.45,
+                    radius: Math.random() * 1.8 + 0.8
+                }));
+            }
+
+            function animate() {
+                ctx.clearRect(0, 0, width, height);
+                for (let i = 0; i < particles.length; i++) {
+                    const p = particles[i];
+                    p.x += p.vx;
+                    p.y += p.vy;
+
+                    if (p.x < 0 || p.x > width) p.vx *= -1;
+                    if (p.y < 0 || p.y > height) p.vy *= -1;
+
+                    ctx.beginPath();
+                    ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+                    ctx.fillStyle = 'rgba(129, 140, 248, 0.65)';
+                    ctx.fill();
+
+                    for (let j = i + 1; j < particles.length; j++) {
+                        const p2 = particles[j];
+                        const dist = Math.hypot(p.x - p2.x, p.y - p2.y);
+                        if (dist < 130) {
+                            ctx.beginPath();
+                            ctx.moveTo(p.x, p.y);
+                            ctx.lineTo(p2.x, p2.y);
+                            ctx.strokeStyle = `rgba(56, 189, 248, ${0.18 * (1 - dist / 130)})`;
+                            ctx.lineWidth = 0.8;
+                            ctx.stroke();
+                        }
+                    }
+                }
+                requestAnimationFrame(animate);
+            }
+
+            window.addEventListener('resize', () => {
+                resize();
+                createParticles();
+            });
+
+            resize();
+            createParticles();
+            animate();
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            const os = detectDeviceOS();
+            configureSilentButtons(os);
+            initScrollAnimations();
+            startHeroSlideshow();
+            initBackgroundParticles();
+        });
+    </script>
 </body>
 </html>
