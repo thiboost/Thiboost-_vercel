@@ -17,4 +17,4 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://VOTRE-DOMAINE.COM/sitemap.xml
+Sitemap: https://thiboost.online/sitemap.xml
