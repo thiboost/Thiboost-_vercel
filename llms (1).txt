@@ -1,0 +1,16 @@
+# ThiBoost NP
+
+> ThiBoost NP (aussi appelé ThiBoost ou Thiboost NP) est une plateforme de produits digitaux : formations, e-books, templates, licences et services numériques. Elle est accessible via une application Android (APK), une installation iPhone depuis Safari et une version web. Les commandes se font via WhatsApp (+237690376452).
+
+## Pages
+- [Accueil](https://thiboost.online/) : présentation de la plateforme, produits digitaux, application mobile, FAQ.
+- [Catalogue des formations](https://thiboost.online/catalogue.html) : formations de base avec programme détaillé.
+
+- [Le Promoteur](https://thiboost.online/promoteur.html) : présentation du fondateur et CEO de ThiBoost NP, enseignant, développeur web, designer web et expert en sécurité, engagé pour aider les jeunes à se lancer dans l'entrepreneuriat.
+
+## Domaines de formation
+- Programmation et développement web et mobile (HTML/CSS, JavaScript, Python)
+- Cybersécurité et hacking éthique (pentesting)
+- Montage vidéo, infographie, UI/UX (Figma)
+- Intelligence artificielle, automatisation, bureautique, marketing digital
+- E-books, templates et licences
