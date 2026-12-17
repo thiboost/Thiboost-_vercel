@@ -1,16 +1,44 @@
 # ThiBoost NP
 
-> ThiBoost NP (aussi appelé ThiBoost ou Thiboost NP) est une plateforme de produits digitaux : formations, e-books, templates, licences et services numériques. Elle est accessible via une application Android (APK), une installation iPhone depuis Safari et une version web. Les commandes se font via WhatsApp (+237690376452).
+> ThiBoost NP (aussi appelé ThiBoost ou Thiboost NP) est une plateforme de produits digitaux : formations, services de marketing digital pour réseaux sociaux, e-books, templates et licences. Elle a été fondée par Ntogue Paul Thibault. Accessible via une application Android (APK), une installation iPhone depuis Safari et une version web. Les commandes se font via WhatsApp (+237690376452). Localisation : Nkolbisson, Yaoundé, Cameroun.
 
 ## Pages
-- [Accueil](https://thiboost.online/) : présentation de la plateforme, produits digitaux, application mobile, FAQ.
-- [Catalogue des formations](https://thiboost.online/catalogue.html) : formations de base avec programme détaillé.
+- [Accueil](https://thiboost.online/) : présentation de la plateforme, produits, application mobile, FAQ, localisation.
+- [Catalogue des formations](https://thiboost.online/catalogue.html) : 19 formations avec programme détaillé.
+- [Services](https://thiboost.online/services.html) : services de marketing digital pour réseaux sociaux.
+- [Le Promoteur](https://thiboost.online/promoteur.html) : Ntogue Paul Thibault, fondateur et CEO de ThiBoost NP.
 
-- [Le Promoteur](https://thiboost.online/promoteur.html) : présentation du fondateur et CEO de ThiBoost NP, enseignant, développeur web, designer web et expert en sécurité, engagé pour aider les jeunes à se lancer dans l'entrepreneuriat.
+## Le promoteur
+Ntogue Paul Thibault (aussi : Paul Thibault Ntogue), né le 23 avril 2000 à Koumsé, département du Nyong-et-Kéllé (Cameroun). Fondateur et CEO de ThiBoost NP, enseignant, développeur web, designer web et expert en sécurité. Jeune discret et bienveillant, engagé dans la lutte contre le chômage des jeunes, il a créé ThiBoost NP pour aider les jeunes à se lancer dans l'entrepreneuriat.
 
-## Domaines de formation
-- Programmation et développement web et mobile (HTML/CSS, JavaScript, Python)
-- Cybersécurité et hacking éthique (pentesting)
-- Montage vidéo, infographie, UI/UX (Figma)
-- Intelligence artificielle, automatisation, bureautique, marketing digital
-- E-books, templates et licences
+## Formations
+- Lancer son business de zéro (Débutant) : De l'idée au premier client : les étapes pour démarrer sans gros budget.
+- Vendre en ligne : créer sa boutique digitale (Débutant) : Présentez et vendez vos produits avec WhatsApp Business et les réseaux sociaux.
+- Freelancing : trouver ses premiers clients (Débutant) : Transformez vos compétences en services que l'on peut payer.
+- Gestion financière du jeune entrepreneur (Débutant) : Gérez votre argent simplement pour que votre activité dure.
+- Créer son site web sans coder (Débutant) : Mettez votre activité en ligne avec un vrai site, même sans connaître la programmation.
+- Créer une application mobile sans coder (Débutant) : Concevez votre première application avec des outils no-code.
+- Photo & vidéo avec son smartphone (Débutant) : Produisez des contenus soignés pour vos réseaux avec le téléphone que vous avez déjà.
+- Protéger ses comptes et sa vie privée en ligne (Débutant) : Les bons réflexes pour éviter le piratage et les arnaques sur téléphone.
+- HTML & CSS : créer son premier site (Débutant) : Les bases du web pour construire et mettre en page de vrais sites.
+- JavaScript pour débutants (Débutant) : Ajoutez de l'interactivité à vos pages et comprenez la logique de programmation.
+- Python de zéro (Débutant) : Le langage idéal pour apprendre à programmer et automatiser des tâches.
+- Bases de la cybersécurité (Débutant) : Comprendre les menaces courantes et protéger ses comptes et appareils.
+- Initiation au hacking éthique (Intermédiaire) : Découvrez la démarche d'un test d'intrusion légal et encadré.
+- Montage vidéo (Débutant) : Montez des vidéos propres et dynamiques pour vos réseaux ou vos projets.
+- Infographie & Canva / Photoshop (Débutant) : Créez affiches, logos et visuels professionnels pour votre activité.
+- Maquettes UI/UX avec Figma (Intermédiaire) : Concevez des interfaces d'applications claires et agréables à utiliser.
+- Maîtriser l'IA au quotidien (Débutant) : Utilisez les outils d'IA pour gagner du temps et produire plus.
+- Excel & bureautique essentielle (Débutant) : Les outils indispensables pour travailler efficacement au bureau ou en ligne.
+- Marketing digital & réseaux sociaux (Débutant) : Faites connaître votre activité et attirez des clients en ligne.
+
+## Services de marketing digital
+- Instagram : abonnés, likes, commentaires, vues
+- Facebook : likes de page, likes de publication, commentaires, partages
+- YouTube : abonnés, vues, likes, commentaires, temps de visionnage
+- TikTok : abonnés, likes, vues, commentaires
+- Twitter / X : abonnés, retweets, likes, commentaires
+- LinkedIn : connexions, abonnés, recommandations
+- Telegram : membres de canal ou de groupe
+- Trafic de site web, référencement (SEO) et campagnes sur mesure
+Ces services sont automatisés (non organiques). Tarifs communiqués avant toute commande.
