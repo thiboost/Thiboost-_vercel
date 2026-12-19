@@ -1,36 +1,39 @@
 # ThiBoost NP
 
-> ThiBoost NP (aussi appelé ThiBoost ou Thiboost NP) est une plateforme de produits digitaux : formations, services de marketing digital pour réseaux sociaux, e-books, templates et licences. Elle a été fondée par Ntogue Paul Thibault. Accessible via une application Android (APK), une installation iPhone depuis Safari et une version web. Les commandes se font via WhatsApp (+237690376452). Localisation : Nkolbisson, Yaoundé, Cameroun.
+> ThiBoost NP (aussi appelé ThiBoost ou Thiboost NP) est une plateforme de produits digitaux : formations, cours en ligne, services de marketing digital pour réseaux sociaux, e-books, templates et licences. Elle a été fondée par Ntogue Paul Thibault. Accessible via une application Android (APK), une installation iPhone depuis Safari et une version web. Les commandes se font via WhatsApp (+237690376452). Localisation : Nkolbisson, Yaoundé, Cameroun.
 
 ## Pages
 - [Accueil](https://thiboost.online/) : présentation de la plateforme, produits, application mobile, FAQ, localisation.
-- [Catalogue des formations](https://thiboost.online/catalogue.html) : 19 formations avec programme détaillé.
+- [Catalogue des formations](https://thiboost.online/catalogue.html) : 21 formations.
+- [Espace cours](https://thiboost.online/cours.html) : choisir un domaine, accéder au programme d'un cours module par module, puis contacter ThiBoost NP sur WhatsApp.
 - [Services](https://thiboost.online/services.html) : services de marketing digital pour réseaux sociaux.
 - [Le Promoteur](https://thiboost.online/promoteur.html) : Ntogue Paul Thibault, fondateur et CEO de ThiBoost NP.
 
 ## Le promoteur
-Ntogue Paul Thibault (aussi : Paul Thibault Ntogue), né le 23 avril 2000 à Koumsé, département du Nyong-et-Kéllé (Cameroun). Fondateur et CEO de ThiBoost NP, enseignant, développeur web, designer web et expert en sécurité. Jeune discret et bienveillant, engagé dans la lutte contre le chômage des jeunes, il a créé ThiBoost NP pour aider les jeunes à se lancer dans l'entrepreneuriat.
+Ntogue Paul Thibault (aussi : Paul Thibault Ntogue), né le 23 avril 2000 à Koumsé-Nord, département du Nyong-et-Kéllé, région du Centre (Cameroun). Fondateur et CEO de ThiBoost NP, enseignant, expert en intelligence artificielle, développeur web, designer web et expert en sécurité. Issu d'une famille modeste et grandi en milieu urbain, jeune discret et bienveillant, qui compte faire de l'intelligence artificielle son domaine de prédilection et le domaine privilégié de ThiBoost NP, engagé dans la lutte contre le chômage des jeunes, il a créé ThiBoost NP pour aider les jeunes à se lancer dans l'entrepreneuriat.
 
-## Formations
-- Lancer son business de zéro (Débutant) : De l'idée au premier client : les étapes pour démarrer sans gros budget.
-- Vendre en ligne : créer sa boutique digitale (Débutant) : Présentez et vendez vos produits avec WhatsApp Business et les réseaux sociaux.
-- Freelancing : trouver ses premiers clients (Débutant) : Transformez vos compétences en services que l'on peut payer.
-- Gestion financière du jeune entrepreneur (Débutant) : Gérez votre argent simplement pour que votre activité dure.
-- Créer son site web sans coder (Débutant) : Mettez votre activité en ligne avec un vrai site, même sans connaître la programmation.
-- Créer une application mobile sans coder (Débutant) : Concevez votre première application avec des outils no-code.
-- Photo & vidéo avec son smartphone (Débutant) : Produisez des contenus soignés pour vos réseaux avec le téléphone que vous avez déjà.
-- Protéger ses comptes et sa vie privée en ligne (Débutant) : Les bons réflexes pour éviter le piratage et les arnaques sur téléphone.
-- HTML & CSS : créer son premier site (Débutant) : Les bases du web pour construire et mettre en page de vrais sites.
-- JavaScript pour débutants (Débutant) : Ajoutez de l'interactivité à vos pages et comprenez la logique de programmation.
-- Python de zéro (Débutant) : Le langage idéal pour apprendre à programmer et automatiser des tâches.
-- Bases de la cybersécurité (Débutant) : Comprendre les menaces courantes et protéger ses comptes et appareils.
-- Initiation au hacking éthique (Intermédiaire) : Découvrez la démarche d'un test d'intrusion légal et encadré.
-- Montage vidéo (Débutant) : Montez des vidéos propres et dynamiques pour vos réseaux ou vos projets.
-- Infographie & Canva / Photoshop (Débutant) : Créez affiches, logos et visuels professionnels pour votre activité.
-- Maquettes UI/UX avec Figma (Intermédiaire) : Concevez des interfaces d'applications claires et agréables à utiliser.
-- Maîtriser l'IA au quotidien (Débutant) : Utilisez les outils d'IA pour gagner du temps et produire plus.
-- Excel & bureautique essentielle (Débutant) : Les outils indispensables pour travailler efficacement au bureau ou en ligne.
-- Marketing digital & réseaux sociaux (Débutant) : Faites connaître votre activité et attirez des clients en ligne.
+## Formations et cours
+- Lancer son business de zéro (Débutant, domaine Entrepreneuriat) : De l'idée au premier client : les étapes pour démarrer sans gros budget. Programme : Trouver et tester son idée, Comprendre son client, Fixer ses prix, Plan d'action sur 30 jours, Décrocher ses premiers clients. https://thiboost.online/cours.html#c=lancer-business
+- Vendre en ligne : créer sa boutique digitale (Débutant, domaine Entrepreneuriat) : Présentez et vendez vos produits avec WhatsApp Business et les réseaux sociaux. Programme : Choisir quoi vendre, Boutique WhatsApp Business et réseaux, Photos et fiches produits, Paiement et livraison, Fidéliser ses clients. https://thiboost.online/cours.html#c=vendre-en-ligne
+- Freelancing : trouver ses premiers clients (Débutant, domaine Entrepreneuriat) : Transformez vos compétences en services que l'on peut payer. Programme : Définir son offre de service, Construire son portfolio, Plateformes et réseau, Devis et négociation, Livrer et se faire recommander. https://thiboost.online/cours.html#c=freelancing
+- Gestion financière du jeune entrepreneur (Débutant, domaine Entrepreneuriat) : Gérez votre argent simplement pour que votre activité dure. Programme : Budget de départ, Calculer coûts et bénéfices, Séparer argent perso et pro, Suivre ses ventes avec Excel, Préparer un dossier de financement. https://thiboost.online/cours.html#c=gestion-financiere
+- HTML & CSS : créer son premier site (Débutant, domaine Programmation & Web) : Les bases du web pour construire et mettre en page de vrais sites. Programme : Structure d'une page HTML, Textes, images, liens et formulaires, Mise en page avec CSS et Flexbox, Site responsive pour mobile, Mise en ligne de votre site. https://thiboost.online/cours.html#c=html-css
+- JavaScript pour débutants (Débutant, domaine Programmation & Web) : Ajoutez de l'interactivité à vos pages et comprenez la logique de programmation. Programme : Variables, conditions et boucles, Fonctions et tableaux, Manipuler le DOM, Gérer les clics et événements, Mini-projet interactif. https://thiboost.online/cours.html#c=javascript
+- Python de zéro (Débutant, domaine Programmation & Web) : Le langage idéal pour apprendre à programmer et automatiser des tâches. Programme : Installation et premiers scripts, Types de données et structures, Fonctions et modules, Lire et écrire des fichiers, Petits projets pratiques. https://thiboost.online/cours.html#c=python
+- Créer son site web sans coder (Débutant, domaine Programmation & Web) : Mettez votre activité en ligne avec un vrai site, même sans connaître la programmation. Programme : Nom de domaine et hébergement, Installer et configurer son site, Pages, menus et design, Formulaire de contact et bases du référencement, Mise en ligne. https://thiboost.online/cours.html#c=site-sans-coder
+- Créer une application mobile sans coder (Débutant, domaine Programmation & Web) : Concevez votre première application avec des outils no-code. Programme : Définir les besoins de l'application, Outils no-code, Écrans et navigation, Base de données simple, Tester et publier. https://thiboost.online/cours.html#c=app-sans-coder
+- Bases de la cybersécurité (Débutant, domaine Cybersécurité) : Comprendre les menaces courantes et protéger ses comptes et appareils. Programme : Réseaux : notions essentielles, Mots de passe et authentification, Phishing et arnaques en ligne, Sécuriser son smartphone et son PC, Bonnes pratiques au quotidien. https://thiboost.online/cours.html#c=bases-cyber
+- Initiation au hacking éthique (Intermédiaire, domaine Cybersécurité) : Découvrez la démarche d'un test d'intrusion légal et encadré. Programme : Cadre légal et éthique, Linux pour la cybersécurité, Reconnaissance et analyse, Notions de vulnérabilités web, Rédiger un rapport d'audit. https://thiboost.online/cours.html#c=hacking-ethique
+- Protéger ses comptes et sa vie privée en ligne (Débutant, domaine Cybersécurité) : Les bons réflexes pour éviter le piratage et les arnaques sur téléphone. Programme : Double authentification, Gestionnaire de mots de passe, Reconnaître les arnaques courantes, Sauvegarder ses données, Protéger ses clients et son activité. https://thiboost.online/cours.html#c=protection-comptes
+- Montage vidéo (Débutant, domaine Design & Montage) : Montez des vidéos propres et dynamiques pour vos réseaux ou vos projets. Programme : Prise en main du logiciel, Coupes, transitions et rythme, Sous-titres et texte animé, Son et musique, Export pour chaque plateforme. https://thiboost.online/cours.html#c=montage-video
+- Infographie & Canva / Photoshop (Débutant, domaine Design & Montage) : Créez affiches, logos et visuels professionnels pour votre activité. Programme : Principes de design, Couleurs et typographie, Créer un logo simple, Affiches et posts réseaux sociaux, Retouche d'images. https://thiboost.online/cours.html#c=infographie
+- Maquettes UI/UX avec Figma (Intermédiaire, domaine Design & Montage) : Concevez des interfaces d'applications claires et agréables à utiliser. Programme : Bases de Figma, Composants et grilles, Wireframes et maquettes, Prototype cliquable, Partage et handoff développeur. https://thiboost.online/cours.html#c=figma
+- Photo & vidéo avec son smartphone (Débutant, domaine Design & Montage) : Produisez des contenus soignés pour vos réseaux avec le téléphone que vous avez déjà. Programme : Lumière et cadrage, Son et stabilité, Retouche mobile, Contenus courts pour réseaux sociaux, Organiser sa production. https://thiboost.online/cours.html#c=photo-video
+- Maîtriser l'IA au quotidien (Débutant, domaine Intelligence Artificielle) : Utilisez les outils d'IA pour gagner du temps et produire plus. Programme : Comprendre les assistants IA, Écrire de bons prompts, IA pour textes, images et recherche, Automatiser des tâches simples, Limites et bon usage de l'IA. https://thiboost.online/cours.html#c=ia-quotidien
+- Créer du contenu et vendre avec l'IA (Débutant, domaine Intelligence Artificielle) : Produisez des publications, des textes de vente et des visuels avec l'aide de l'IA. Programme : Trouver des idées de contenu, Rédiger des textes de vente, Créer des visuels avec l'IA, Répondre vite aux clients, Garder une touche humaine. https://thiboost.online/cours.html#c=ia-contenu
+- Automatiser son activité avec l'IA (Intermédiaire, domaine Intelligence Artificielle) : Gagnez du temps en automatisant les tâches répétitives de votre activité. Programme : Repérer ce qui peut être automatisé, Outils d'automatisation, Créer un premier scénario, Ajouter l'IA aux automatisations, Sécurité et bon usage. https://thiboost.online/cours.html#c=ia-automatisation
+- Excel & bureautique essentielle (Débutant, domaine Bureautique & Marketing) : Les outils indispensables pour travailler efficacement au bureau ou en ligne. Programme : Tableaux et formules de base, Graphiques et mise en forme, Word et documents professionnels, Présentations PowerPoint, Organisation de fichiers. https://thiboost.online/cours.html#c=excel-bureautique
+- Marketing digital & réseaux sociaux (Débutant, domaine Bureautique & Marketing) : Faites connaître votre activité et attirez des clients en ligne. Programme : Définir son offre et sa cible, Créer du contenu régulier, Facebook, Instagram, TikTok, WhatsApp Business, Publicité en ligne : les bases, Mesurer ses résultats. https://thiboost.online/cours.html#c=marketing-digital
 
 ## Services de marketing digital
 - Instagram : abonnés, likes, commentaires, vues
