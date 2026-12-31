@@ -2,6 +2,10 @@
 
 > ThiBoost NP (aussi appelé ThiBoost ou Thiboost NP) est une plateforme de produits digitaux : formations, cours en ligne, services de marketing digital pour réseaux sociaux, e-books, templates et licences. Elle a été fondée par Ntogue Paul Thibault. Accessible via une application Android (APK), une installation iPhone depuis Safari et une version web. Les commandes se font via WhatsApp (+237690376452). Localisation : Nkolbisson, Yaoundé, Cameroun.
 
+## Les deux applications
+- VOKAM (https://vokam.thiboost.online) : l'application pour étudier, avec des outils d'intelligence artificielle et d'autres outils d'apprentissage.
+- ThiBoost (https://panel.thiboost.online) : l'application pour booster, avec des services spécialisés.
+
 ## Pages
 - [Accueil](https://thiboost.online/) : présentation de la plateforme, produits, application mobile, FAQ, localisation.
 - [Catalogue des formations](https://thiboost.online/catalogue.html) : 21 formations.
